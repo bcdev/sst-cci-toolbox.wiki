@@ -10,6 +10,7 @@ h1. Related Links
 
 * [[ECDF services description|http://www.ed.ac.uk/schools-departments/information-services/services/research-support/research-computing/ecdf/services]]
 * [[RTTOV-10 at research.metoffice.gov|http://research.metoffice.gov.uk/research/interproj/nwpsaf/rtm/]]
+* [[Group for High-Resolution Sea Surface Temperature (SST) (GHRSST)|https://www.ghrsst.org/]]
 
 h1. Match-up Access Interfaces
 
