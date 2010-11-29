@@ -1,4 +1,4 @@
-h3. Definitions
+# Definitions
 
 *MM* - multi-sensor match-up (coincidence). 
 
@@ -48,7 +48,7 @@ The criteria are
 
 *Reference data* - subset of in situ data (marked by flag in ATSR MD)
 
-h3. Special Datasets
+# Special Datasets
 
 The following datasets are the resulting extracts of predefined MMS database queries.
 
@@ -60,7 +60,7 @@ The following datasets are the resulting extracts of predefined MMS database que
 
 *Reference MMD* - an extract from the MMS database. Includes only MMs for reference data. 
 
-h3. Users
+# Users
 
 *MMD data provider* - internal to project. Provides baseline MD (ATSR, METOP, SEVIRI) files for populating MMD; also in situ (drifting and moored buoys only) ATSR (Level 1b), AVHRR GAC (Level 1A), PMW (Level 2 AMSR-E and TMI), aerosol (TOMS AAI, SAGE II extiction profiles) and NWP (ECMWF - lots of fields!).
 
@@ -70,54 +70,55 @@ h3. Users
 
 *CDRP and validation users* - internal to project; can query all data in MMD
 
-h3. Timeline
+# Timeline
 
-* *M1*, KO+6, end of Jan 2011. Have a first version of MMS database in place covering 2007 - Sep.2010, extraction possible for the training dataset. Full ingestion.
-* *M2*, end of April 2011. DBT2 extraction possible and done, full data coverage required, may have to wait for (partial) GAC data
-* *M2'*, re-issue on availability of the full GAC data (optional)
-* *M3*, KO+13, Sept. 2011. ingestion of additional fields, update of existing fields by RR input, full functionality
+* *M1:*, KO+6, end of Jan 2011. Have a first version of MMS database in place covering 2007 - Sep.2010, extraction possible for the training dataset. Full ingestion.
+* *M2:*, end of April 2011. DBT2 extraction possible and done, full data coverage required, may have to wait for (partial) GAC data
+* *M2':*, re-issue on availability of the full GAC data (optional)
+* *M3:*, KO+13, Sept. 2011. ingestion of additional fields, update of existing fields by RR input, full functionality
 
-h3. System Requirements
+# System Requirements
 
+## Data Input
 
-h4. Data Input
-
-* *M1* MMS shall support the ingestion of new MD files, in-situ, satellite data files, ...
+* *M1:* MMS shall support the ingestion of new MD files, in-situ, satellite data files, ...
 * MMS (finally) shall ingest in-situ data and satellite data (to generate the MD files, which becomes an internal function) (desirable)
-* *M3* MMS shall validate input files and check for duplication of existing data
-* *M3* MMS shall support updates of existing fields (by adding columns with the updates, not by updates within files), 
-* *M1* MMS shall support the addition of new fields (e.g. from RRDP users, from ARC reprocessing) in the [MMD Exchange Format]. Priorities: MODIS, GOES, MTSAT. 
-* *M3* MMS shall support the ingestion of flags and explanation for invalid MMs, e.g. because in-situ is considered invalid. 
-* *M2* MMS shall support versioning of all data being ingested.
+* *M3:* MMS shall validate input files and check for duplication of existing data
+* *M3:* MMS shall support updates of existing fields (by adding columns with the updates, not by updates within files), 
+* *M1:* MMS shall support the addition of new fields (e.g. from RRDP users, from ARC reprocessing) in the [MMD Exchange Format]. Priorities: MODIS, GOES, MTSAT. 
+* *M3:* MMS shall support the ingestion of flags and explanation for invalid MMs, e.g. because in-situ is considered invalid. 
+* *M2:* MMS shall support versioning of all data being ingested.
 
-h4. Data Processing
+## Data Processing
 
-* *M1* MMS shall compute coincidences from MD inputs. In addition to the coincidence criteria where there is always an ATSR observation we agreed that triplets of Metop+SEVIRI+PMW should also be collected.
+* *M1:* MMS shall compute coincidences from MD inputs. In addition to the coincidence criteria where there is always an ATSR observation we agreed that triplets of Metop+SEVIRI+PMW should also be collected.
 * MMS shall assign additional satellite and auxiliary data:
-*- *M1* MMS shall interpolate NWP values in space and time, and fill it into the fields of MMD extracts. A possible realisation for this is using the MPI CDO operators.
-*- *M3* MMS shall fill in aerosol values as well. This may be implemented by simple nearest-neighbour resampling. This applies to TOMS and SAGE II.
-*- *M1* MMS shall fill in aerosol values from SEVIRI (SDI (sahara dust index) is provided my in SEVIRI MDs already).
-*- *M1* MMS shall fill in in-situ for 24h (see definition, +/-12 h from satellite observation time).
-*- *M1* MMS shall calculate ASDI (ATSR sahara dust index) from ATSR L1b subsence.
-* *M1* MMS shall directly call RTTOV-10. The RTROV-10 output shall be automatically ingested back into the MMS database. 
+** *M1:* MMS shall interpolate NWP values in space and time, and fill it into the fields of MMD extracts. A possible realisation for this is using the MPI CDO operators.
+** *M3:* MMS shall fill in aerosol values as well. This may be implemented by simple nearest-neighbour resampling. This applies to TOMS and SAGE II.
+** *M1:* MMS shall fill in aerosol values from SEVIRI (SDI (sahara dust index) is provided my in SEVIRI MDs already).
+** *M1:* MMS shall fill in in-situ for 24h (see definition, +/-12 h from satellite observation time).
+** *M1:* MMS shall calculate ASDI (ATSR sahara dust index) from ATSR L1b subsence.
+* *M1:* MMS shall directly call RTTOV-10. The RTROV-10 output shall be automatically ingested back into the MMS database. 
 
-h4. Data Output
+## Data Output
 
-* *M3* MMS shall assign a unique DOI for each of the datasets extracted from the MMS database.
-* *M3* MMS shall support the extraction of data using selection criteria (on in-situ data and other fields) and projection to fields
-* *M1* MMS shall provide MMD files - extracts as NetCDF files using a specified format.
+* *M3:* MMS shall assign a unique DOI for each of the datasets extracted from the MMS database.
+* *M3:* MMS shall support the extraction of data using selection criteria (on in-situ data and other fields) and projection to fields
+* *M1:* MMS shall provide MMD files - extracts as NetCDF files using a specified format.
 
-h4. Interfaces
-* *M2* MMS shall provide a command line interface (+ text files as parameters) for ingestion and extraction, and inspection (developed in several versions)
+## Interfaces
+
+* *M2:* MMS shall provide a command line interface (+ text files as parameters) for ingestion and extraction, and inspection (developed in several versions)
 * MMS shall provide a GUI for upload for ingestion, ingestion authorisation, extraction and inspection (desirable)
 * MMS shall provide a format validation tool for RRDP inputs to be used externally (desirable)
 * MMS shall provide a visualisation tool that informs about the current DB contents in terms of sensors, spatial and temporal coverage, number of coincidences (desired)
 
-h4. Non-functional
-* *M3* MMS shall have clearly defined access policies for its Users (see above)
-* *M2* MMS shall provide a complete tracability of all data that is ingested into it. Traceability means:
-*- Trace back the original data (any file) 
-*- When, who, what has been ingested?
+## Non-functional
+
+* *M3:* MMS shall have clearly defined access policies for its Users (see above)
+* *M2:* MMS shall provide a complete tracability of all data that is ingested into it. Traceability means:
+** Trace back the original data (any file) 
+** When, who, what has been ingested?
 
 
 
