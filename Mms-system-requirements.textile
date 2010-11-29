@@ -16,8 +16,8 @@ h3. Definitions
 * AVHRR GAC (NOAA format), 
 * PMW (NetCDF format), 
 * NWP (ECMWF ERA-interim, GRIB format, single values only), 
-* aerosol (TOMS (text format), SAGE II (binary, IDL reader available), SDI, ASDI, single values only, {color:red}action on Gary: clarify if area or single value{color}), 
-* sea-ice concentration (NetCDF or HDF) {color:red}action on Gary: clarify if area or single value{color}).
+* aerosol (TOMS (text format), SAGE II (binary, IDL reader available), SDI, ASDI, single values only, action on Gary: clarify if area or single value), 
+* sea-ice concentration (NetCDF or HDF) action on Gary: clarify if area or single value).
 * history of in-situ data (NetCDF format)
 
 Forward model fields and other fields will be added later during the project. 
@@ -83,40 +83,40 @@ h3. System Requirements
 
 h4. Data Input
 
-* {color:red}*M1*{color} MMS shall support the ingestion of new MD files, in-situ, satellite data files, ...
+* *M1* MMS shall support the ingestion of new MD files, in-situ, satellite data files, ...
 * MMS (finally) shall ingest in-situ data and satellite data (to generate the MD files, which becomes an internal function) (desirable)
-* {color:green}*M3*{color} MMS shall validate input files and check for duplication of existing data
-* {color:green}*M3*{color} MMS shall support updates of existing fields (by adding columns with the updates, not by updates within files), 
-* {color:red}*M1*{color} MMS shall support the addition of new fields (e.g. from RRDP users, from ARC reprocessing) in the [MMD Exchange Format]. Priorities: MODIS, GOES, MTSAT. 
-* {color:green}*M3*{color} MMS shall support the ingestion of flags and explanation for invalid MMs, e.g. because in-situ is considered invalid. 
-* {color:blue}*M2*{color} MMS shall support versioning of all data being ingested.
+* *M3* MMS shall validate input files and check for duplication of existing data
+* *M3* MMS shall support updates of existing fields (by adding columns with the updates, not by updates within files), 
+* *M1* MMS shall support the addition of new fields (e.g. from RRDP users, from ARC reprocessing) in the [MMD Exchange Format]. Priorities: MODIS, GOES, MTSAT. 
+* *M3* MMS shall support the ingestion of flags and explanation for invalid MMs, e.g. because in-situ is considered invalid. 
+* *M2* MMS shall support versioning of all data being ingested.
 
 h4. Data Processing
 
-* {color:red}*M1*{color} MMS shall compute coincidences from MD inputs. In addition to the coincidence criteria where there is always an ATSR observation we agreed that triplets of Metop+SEVIRI+PMW should also be collected.
+* *M1* MMS shall compute coincidences from MD inputs. In addition to the coincidence criteria where there is always an ATSR observation we agreed that triplets of Metop+SEVIRI+PMW should also be collected.
 * MMS shall assign additional satellite and auxiliary data:
-*- {color:red}*M1*{color} MMS shall interpolate NWP values in space and time, and fill it into the fields of MMD extracts. A possible realisation for this is using the MPI CDO operators.
-*- {color:green}*M3*{color} MMS shall fill in aerosol values as well. This may be implemented by simple nearest-neighbour resampling. This applies to TOMS and SAGE II.
-*- {color:red}*M1*{color} MMS shall fill in aerosol values from SEVIRI (SDI (sahara dust index) is provided my in SEVIRI MDs already).
-*- {color:red}*M1*{color} MMS shall fill in in-situ for 24h (see definition, +/-12 h from satellite observation time).
-*- {color:red}*M1*{color} MMS shall calculate ASDI (ATSR sahara dust index) from ATSR L1b subsence.
-* {color:red}*M1*{color} MMS shall directly call RTTOV-10. The RTROV-10 output shall be automatically ingested back into the MMS database. 
+*- *M1* MMS shall interpolate NWP values in space and time, and fill it into the fields of MMD extracts. A possible realisation for this is using the MPI CDO operators.
+*- *M3* MMS shall fill in aerosol values as well. This may be implemented by simple nearest-neighbour resampling. This applies to TOMS and SAGE II.
+*- *M1* MMS shall fill in aerosol values from SEVIRI (SDI (sahara dust index) is provided my in SEVIRI MDs already).
+*- *M1* MMS shall fill in in-situ for 24h (see definition, +/-12 h from satellite observation time).
+*- *M1* MMS shall calculate ASDI (ATSR sahara dust index) from ATSR L1b subsence.
+* *M1* MMS shall directly call RTTOV-10. The RTROV-10 output shall be automatically ingested back into the MMS database. 
 
 h4. Data Output
 
-* {color:green}*M3*{color} MMS shall assign a unique DOI for each of the datasets extracted from the MMS database.
-* {color:green}*M3*{color} MMS shall support the extraction of data using selection criteria (on in-situ data and other fields) and projection to fields
-* {color:red}*M1*{color} MMS shall provide MMD files - extracts as NetCDF files using a specified format.
+* *M3* MMS shall assign a unique DOI for each of the datasets extracted from the MMS database.
+* *M3* MMS shall support the extraction of data using selection criteria (on in-situ data and other fields) and projection to fields
+* *M1* MMS shall provide MMD files - extracts as NetCDF files using a specified format.
 
 h4. Interfaces
-* {color:blue}*M2*{color} MMS shall provide a command line interface (+ text files as parameters) for ingestion and extraction, and inspection (developed in several versions)
+* *M2* MMS shall provide a command line interface (+ text files as parameters) for ingestion and extraction, and inspection (developed in several versions)
 * MMS shall provide a GUI for upload for ingestion, ingestion authorisation, extraction and inspection (desirable)
 * MMS shall provide a format validation tool for RRDP inputs to be used externally (desirable)
 * MMS shall provide a visualisation tool that informs about the current DB contents in terms of sensors, spatial and temporal coverage, number of coincidences (desired)
 
 h4. Non-functional
-* {color:green}*M3*{color} MMS shall have clearly defined access policies for its Users (see above)
-* {color:blue}*M2*{color} MMS shall provide a complete tracability of all data that is ingested into it. Traceability means:
+* *M3* MMS shall have clearly defined access policies for its Users (see above)
+* *M2* MMS shall provide a complete tracability of all data that is ingested into it. Traceability means:
 *- Trace back the original data (any file) 
 *- When, who, what has been ingested?
 
