@@ -113,7 +113,7 @@ h2. Interfaces
 * *Opt:* MMS shall provide a format validation tool for RRDP inputs to be used externally (desirable)
 * *Opt:* MMS shall provide a visualisation tool that informs about the current DB contents in terms of sensors, spatial and temporal coverage, number of coincidences (desirable)
 
-## Non-functional
+h2. Non-functional
 
 * *M3:* MMS shall have clearly defined access policies for its Users (see above)
 * *M2:* MMS shall provide a complete tracability of all data that is ingested into it. Traceability means:
