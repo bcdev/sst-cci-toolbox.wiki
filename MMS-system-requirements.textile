@@ -60,8 +60,6 @@ The following datasets are the resulting extracts of predefined MMS database que
 
 *Reference MMD* - an extract from the MMS database. Includes only MMs for reference data. 
 
-
-
 h3. Users
 
 *MMD data provider* - internal to project. Provides baseline MD (ATSR, METOP, SEVIRI) files for populating MMD; also in situ (drifting and moored buoys only) ATSR (Level 1b), AVHRR GAC (Level 1A), PMW (Level 2 AMSR-E and TMI), aerosol (TOMS AAI, SAGE II extiction profiles) and NWP (ECMWF - lots of fields!).
@@ -80,6 +78,7 @@ h3. Timeline
 * *M3*, KO+13, Sept. 2011. ingestion of additional fields, update of existing fields by RR input, full functionality
 
 h3. System Requirements
+
 
 h4. Data Input
 
