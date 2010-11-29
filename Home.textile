@@ -1,6 +1,6 @@
 Welcome to the Wiki for the *Multi-sensor Match-up System (MMS)* of the SST_cci project.
 
 h1. Index
-* [MMS System Requirements]
-* [Related Links]
+* [[MMS System Requirements]]
+* [[Related Links]]
 
