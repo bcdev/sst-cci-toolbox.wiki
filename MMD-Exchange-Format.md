@@ -1,5 +1,3 @@
-MMD Exchange Format
-
 MMDs are provided as NetCDF 3.0 formatted files, whose structure will generally forllow the one developed for the ATSR Match-up Database [R1][R2].
 
 h1. References
