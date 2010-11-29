@@ -1,0 +1,5 @@
+h1. MD Ingestion Procedure
+
+*Input:* MD file comprising in-situ and ATSR or METOP (if ATSR is not available). In-situ lat,lon,time has been used to find reference pixel of ATSR or METOP, but will not be used anymore. Instead, the reference pixel's centre lat,lon,time becomes the focal point for populating the rest of the record (adding in new satellite data and auxiliary data).
+
+*Processing:* Start with reference pixel from ATSR or METOP. Find METOP (if not already reference), SEVIRI, PMW sub-scenes containing the reference pixel. Populate the MMS database with these. Use reference pixel's centre lat,lon,time to find the in-situ history for the MM. Populate the MMD with it.
