@@ -10,9 +10,9 @@ Verify matching is correct with respect to Gary's number of hits
 
 Complete data inputs
 * Extract subscenes of satellite data (BEAM tools)
-    * ATSR - done, use BEAM reader
-    * NOAA AVHRR GAC - to be completed (2-3d)
-    * PMW - test BEAN NetCDF reader
+      * ATSR - done, use BEAM reader
+      * NOAA AVHRR GAC - to be completed (2-3d)
+      * PMW - test BEAN NetCDF reader
 * Ingest and extract additional satellite and auxiliary data
     * In-situ history
     * TOMS Aerosol  
