@@ -8,17 +8,14 @@ There are at least two high-level options:
 # put each sub-scene extract into a single netCDF file  
 # put all sub-scene extracts into a single netCDF file, for each sensor  
 
-p. Pros (+) and cons (-) for Option 1
-* simple file format (+)
-* can be read with BEAM (+)
-* uncountably many small files (-)
-* file size limit of 2 GB is not a concern (+)
-p. Pros (+) and cons (-) for Option 2
-* simple file format as long as each variable has the same dimensions for all records (+)
-* cannot be read with BEAM yet (-)
-* few files (+)
-* file size limit of 2 GB might be a concern (?)
-
-
-
+p. Pros ('+') and cons ('-') for Option 1
+* simple file format ('+')
+* can be read with BEAM ('+')
+* uncountably many small files ('-')
+* file size limit of 2 GB is not a concern ('+')
+p. Pros ('+') and cons ('-') for Option 2
+* simple file format as long as each variable has the same dimensions for all records ('+')
+* cannot be read with BEAM yet ('-')
+* few files ('+')
+* file size limit of 2 GB is be a concern ('-')
 
