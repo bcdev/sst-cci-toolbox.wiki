@@ -13,6 +13,7 @@ p. Pros ('+') and cons ('-') for Option 1
 * can be read with BEAM ('+')
 * uncountably many small files ('-')
 * file size limit of 2 GB is not a concern ('+')
+
 p. Pros ('+') and cons ('-') for Option 2
 * simple file format as long as each variable has the same dimensions for all records ('+')
 * cannot be read with BEAM yet ('-')
