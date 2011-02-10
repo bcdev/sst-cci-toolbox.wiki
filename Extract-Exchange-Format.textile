@@ -4,7 +4,7 @@ The file format will comply with netCDF 3 and CF Conventions.
 
 h2. Discussion
 
-There are at least two high-level options:
+There are at least two options for storage strategies:
 # put each sub-scene extract into a single netCDF file  
 # put all sub-scene extracts into a single netCDF file per sensor (and maybe per day, month, or year)  
 
