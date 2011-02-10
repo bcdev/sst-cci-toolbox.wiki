@@ -9,7 +9,7 @@ There are at least two high-level options:
 # put all sub-scene extracts into a single netCDF file per sensor (and maybe per day, month, or year)  
 
 p. Option 1 pros and cons
-* simple file format (++)
+* very simple file format (++)
 * can be read with BEAM (+)
 * file size limit of 2 GB is not a concern (+)
 * uncountably many small files (--)
