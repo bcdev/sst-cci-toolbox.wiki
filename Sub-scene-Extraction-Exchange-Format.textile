@@ -2,18 +2,18 @@ The sub-scene extraction exchange format is the format of files, which contain e
 
 The file format will comply with netCDF 3 and CF Conventions.
 
-# Discussion
+h1. Discussion
 
 There are at least two high-level options:
-1. put each sub-scene extract into a single netCDF file  
-2. put all sub-scene extracts into a single netCDF file, for each sensor  
+# put each sub-scene extract into a single netCDF file  
+# put all sub-scene extracts into a single netCDF file, for each sensor  
 
-## Pros (+) and cons (-)
-### Option 1
+h2. Pros (+) and cons (-)
+h3. Option 1
 * simple file format (+)
 * can be read with BEAM (+)
 * uncountably many small files (-)
-### Option 2
+h3. Option 2
 * simple file format as long as each variable has the same dimensions for all records (+)
 * cannot be read with BEAM yet (-)
 * few files (+)
