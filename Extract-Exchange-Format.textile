@@ -8,15 +8,15 @@ There are at least two high-level options:
 # put each sub-scene extract into a single netCDF file  
 # put all sub-scene extracts into a single netCDF file per sensor (and maybe per day, month, or year)  
 
-p. Pros (+) and cons (-) for Option 1
-* simple file format (+)
+p. Option 1 pros and cons
+* simple file format (++)
 * can be read with BEAM (+)
-* uncountably many small files (-)
 * file size limit of 2 GB is not a concern (+)
+* uncountably many small files (--)
 
-p. Pros (+) and cons (-) for Option 2
+p. Option 2 pros and cons
 * simple file format as long as each variable has the same dimensions for all records (+)
 * cannot be read with BEAM yet (-)
-* few files (+)
-* file size limit of 2 GB is a concern when the number of sub-scenes (for AATSR) exceeds 5000 (-)
+* file size limit of 2 GB is not a concern unless the number of sub-scenes (for AATSR) exceeds 5000 (+)
+* few files (++)
 
