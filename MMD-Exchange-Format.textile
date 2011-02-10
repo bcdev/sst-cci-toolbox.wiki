@@ -4,4 +4,7 @@ h1. References
 
 * R1 - [[Specification for the ATSR Match-up Database|https://github.com/downloads/bcdev/sst-cci-toolbox/UL-L2P-P01_1D.pdf]]
 * R2 - [[(A)ATSR Match-up Database Description|https://github.com/downloads/bcdev/sst-cci-toolbox/D3.3_AATSR_Match-up_Database_Description_v0.2.pdf]]
-* R3 - _TODO: Gary to provide example of ARC MDB file_
+* R3 - TODO: Gary to provide example of ARC MDB file
+
+h2. Discussion - 
+
