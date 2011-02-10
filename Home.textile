@@ -6,6 +6,6 @@ h1. Index
 * [[MMS Database]]
 * [[MD Ingestion Procedure]]
 * [[MMD Exchange Format]]
-* [[Subscene Extraction Exchange Format]]
+* [[Extract Exchange Format]]
 * [[Links]]
 
