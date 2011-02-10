@@ -6,5 +6,3 @@ h1. References
 * R2 - [[(A)ATSR Match-up Database Description|https://github.com/downloads/bcdev/sst-cci-toolbox/D3.3_AATSR_Match-up_Database_Description_v0.2.pdf]]
 * R3 - TODO: Gary to provide example of ARC MDB file
 
-h2. Discussion - 
-
