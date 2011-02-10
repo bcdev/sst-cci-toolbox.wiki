@@ -5,8 +5,8 @@ The file format will comply with netCDF 3 and CF Conventions.
 # Discussion
 
 There are at least two high-level options:
-1. put each sub-scene extract into a single netCDF file
-2. put all sub-scene extracts into a single netCDF file, for each sensor
+1. put each sub-scene extract into a single netCDF file  
+2. put all sub-scene extracts into a single netCDF file, for each sensor  
 
 ## Pros (+) and cons (-)
 ### Option 1
