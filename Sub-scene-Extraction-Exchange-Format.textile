@@ -10,9 +10,9 @@ There are at least two high-level options:
 
 h3. Pros (+) and cons (-)
 # Option 1
-*     simple file format (+)
-*     can be read with BEAM (+)
-*     uncountably many small files (-)
+     * simple file format (+)
+     * can be read with BEAM (+)
+     * uncountably many small files (-)
 # Option 2
 *     simple file format as long as each variable has the same dimensions for all records (+)
 *     cannot be read with BEAM yet (-)
