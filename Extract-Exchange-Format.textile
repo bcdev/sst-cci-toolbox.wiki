@@ -1,4 +1,4 @@
-The sub-scene extraction exchange format is the format of files, which contain extracted sub-scenes of AATSR, AVHRR GAC and PMW sensor data. The files shall constitute input for the modified ARC processor.
+The extract exchange format is the format of files, which contain extracted sub-scenes of AATSR, AVHRR GAC and PMW sensor data. The files shall constitute input for the modified ARC processor.
 
 The file format will comply with netCDF 3 and CF Conventions.
 
