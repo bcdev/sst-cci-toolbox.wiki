@@ -8,7 +8,7 @@ Rational for this is that MMS reads the data in chunks of e.g. 1 month. For this
 
 As a generic guideline the data should be stored in a directory tree of the structure:
 
-* &lt;archive area&gt;/eodata/&lt;type&gt;/&lt;revision&gt;/&lt;year&gt;[/&lt;month&gt;[/&lt;day&gt;]]/&lt;file&gt;
+* &lt;archive area&gt;/eodata/&lt;type&gt;/&lt;revision&gt;/&lt;year&gt;(/&lt;month&gt;(/&lt;day&gt;))/&lt;file&gt;
 * example: /fs12/mms/eodata/AMSR-E/v05/2010/06/152/20100601-AMSRE-REMSS-L2P-amsr_l2b_v05_r42957.dat-v01.nc
 * example: /fs12/mms/eodata/METOP_MD/1.0/2010/06/mdb1_metop02_20100601.nc
 
@@ -23,7 +23,7 @@ For the storage on Eddie, we assume that we use the file system on
 * The ATSR and AVHRR satellite data is already provided in subdirectory trees below this. 
 ** example: aatsr/arc112/aatsr/aatsr/2002/08/12/ats_toa_1p/ATS_TOA_1P....N1.gz
 ** example: avhrr/l1b/noaa-15/2010/NSS.GHRR.NK.D10121.S2059.E2253.B6221517.GC.gz
-* ATSR is organised by <year>/<month>/<day>. AVHRR is organised in large directories, one per year with more than 5000 entries.
+* ATSR is organised by &lt;year&gt;/&lt;month&gt;/&lt;day&gt;. AVHRR is organised in large directories, one per year with more than 5000 entries.
 
 * MD files may go into
 ** atsr_md/1.0/2010/atsr_md_201006.nc
@@ -38,5 +38,5 @@ For the storage on Eddie, we assume that we use the file system on
 * In-situ history data is identified by WMO ID (and date range) and may go into
 ** insitu/1.0/???/insitu_WMOID_14934_20100306_20100622.nc
 * Some in-situ data files cover several years. For files added in the future MMS requires that they are ingested before matchups for the respective month are computed. Therefore, ??? may be composed of <year>/<month> of the end date of the interval. If ??? is the first two digits of the call sign then MMS will have to use the file system creation date to detect new files.
-* ECMWF data shall also use a structure of &lt;type&gt;/&lt;revision&gt;/&lt;year&gt;/&lt;month&gt;[/&lt;day&gt;].
+* ECMWF data shall also use a structure of &lt;type&gt;/&lt;revision&gt;/&lt;year&gt;/&lt;month&gt;(/&lt;day&gt;).
 
