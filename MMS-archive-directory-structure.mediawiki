@@ -4,22 +4,22 @@ MMS ingests inputs of various types, among them MD files, satellite L1B or L2 da
 ** Different types shall be in different directories.
 ** Data ingested at different points in time, i.e. new data added later, shall be in different directories.
 
-Rational for this is that MMS reads the data in chunks of e.g. 1 month. For this reason, the optional <month> directory level should be present in the directory tree structure.
+Rational for this is that MMS reads the data in chunks of e.g. 1 month. For this reason, the optional &lt;month&gt; directory level should be present in the directory tree structure.
 
 As a generic guideline the data should be stored in a directory tree of the structure:
 
-* <archive area>/eodata/<type>/<revision>/<year>[/<month>[/<day>]]/<file>
+* &lt;archive area&gt;/eodata/&lt;type&gt;/&lt;revision&gt;/&lt;year&gt;[/&lt;month&gt;[/&lt;day&gt;]]/&lt;file&gt;
 * example: /fs12/mms/eodata/AMSR-E/v05/2010/06/152/20100601-AMSRE-REMSS-L2P-amsr_l2b_v05_r42957.dat-v01.nc
 * example: /fs12/mms/eodata/METOP_MD/1.0/2010/06/mdb1_metop02_20100601.nc
 
-* <archive area> may be different for different types of inputs. 
-* <type> may be composed of <mission>, <sensor> and <code> where reasonable, e.g. avhrr/l1b/noaa-16
-* The purpose of <revision> is to allow parallel storage of updated/reprocessed data without overwriting
+* &lt;archive area&gt; may be different for different types of inputs. 
+* &lt;type&gt; may be composed of &lt;mission&gt;, &lt;sensor&gt; and &lt;code&gt; where reasonable, e.g. avhrr/l1b/noaa-16
+* The purpose of &lt;revision&gt; is to allow parallel storage of updated/reprocessed data without overwriting
 * For inputs of general use (e.g. ATSR satellite data) the structure may deviate from the proposal.
 
 For the storage on Eddie, we assume that we use the file system on
 
-* /exports/nas/exports/cse/geos/scratch/gc/sst-cci/  (= <archive area>)
+* /exports/nas/exports/cse/geos/scratch/gc/sst-cci/  (= &lt;archive area&gt;)
 * The ATSR and AVHRR satellite data is already provided in subdirectory trees below this. 
 ** example: aatsr/arc112/aatsr/aatsr/2002/08/12/ats_toa_1p/ATS_TOA_1P....N1.gz
 ** example: avhrr/l1b/noaa-15/2010/NSS.GHRR.NK.D10121.S2059.E2253.B6221517.GC.gz
@@ -38,5 +38,5 @@ For the storage on Eddie, we assume that we use the file system on
 * In-situ history data is identified by WMO ID (and date range) and may go into
 ** insitu/1.0/???/insitu_WMOID_14934_20100306_20100622.nc
 * Some in-situ data files cover several years. For files added in the future MMS requires that they are ingested before matchups for the respective month are computed. Therefore, ??? may be composed of <year>/<month> of the end date of the interval. If ??? is the first two digits of the call sign then MMS will have to use the file system creation date to detect new files.
-* ECMWF data shall also use a structure of <type>/<revision>/<year>/<month>[/<day>].
+* ECMWF data shall also use a structure of &lt;type&gt;/&lt;revision&gt;/&lt;year&gt;/&lt;month&gt;[/&lt;day&gt;].
 
