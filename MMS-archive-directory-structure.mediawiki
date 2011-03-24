@@ -23,7 +23,15 @@ For the storage on Eddie, we assume that we use the file system on
 * The ATSR and AVHRR satellite data is already provided in subdirectory trees below this. 
 ** example: aatsr/arc112/aatsr/aatsr/2002/08/12/ats_toa_1p/ATS_TOA_1P....N1.gz
 ** example: avhrr/l1b/noaa-15/2010/NSS.GHRR.NK.D10121.S2059.E2253.B6221517.GC.gz
-* ATSR is organised by &lt;year&gt;/&lt;month&gt;/&lt;day&gt;. AVHRR is organised in large directories, one per year with more than 5000 entries.
+* ATSR is currently organised in two directory trees. The first, for data up to Jan 2010 is a copy of the ARC servers:
+** aatsr/arc1&lt;N&gt;2/aatsr/&lt;sensor&gt;/&lt;year&gt;/&lt;month&gt;/&lt;day&gt;/ats_toa_1p
+*** Where &lt;N&gt; is 1,2,3,4 representing the arc server which held the copy. Files are split between arc servers using &lt;N&gt; = day_of_year mod 4 to spread load when processing on the ARC servers.
+*** &lt;sensor&gt; is atsr1, atsr2, aatsr
+*** Data in the arc structure also includes the 'aux' subdirectory containing GEO location tiepoints, interpolated NWP, and SKiN effect corrections used for the ARC project.
+** Data for Feb 2010 onwards is in a copy of the NEODC directory structure:
+*** aatsr/ftpFromNEODC/neodc/aatsr_multimission/aatsr-v2.0/2010/&lt;month&gt;/&lt;day&gt;/ats_toa_1p
+
+* AVHRR is organised in large directories, one per year with more than 5000 entries.
 
 * MD files may go into
 ** atsr_md/1.0/2010/atsr_md_201006.nc
