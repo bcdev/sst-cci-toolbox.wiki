@@ -34,7 +34,7 @@ For the storage on Eddie, we assume that we use the file system on
 ** amsr-e/v05/2010/06/20100601-AMSRE-REMSS-L2P-amsr_l2b_v05_r42957.dat-v01.nc
 * Aerosol and sea ice concentration files may go into
 ** aerosol-aai/1.0/2010/06/20100601.egr
-** sea_ice_conc/1.0/2010/06/ice_conc_nh_201006011200.hdf
+** sea-ice/1.0/2010/06/ice_conc_nh_201006011200.hdf
 * In-situ history data is identified by WMO ID (and date range) and may go into
 ** insitu/1.0/???/insitu_WMOID_14934_20100306_20100622.nc
 * Some in-situ data files cover several years. For files added in the future MMS requires that they are ingested before matchups for the respective month are computed. Therefore, ??? may be composed of &lt;year&gt;/&lt;month&gt; of the end date of the interval. To use the first two digits of the call sign for ??? requires MMS to use the file system creation date to detect new files.
