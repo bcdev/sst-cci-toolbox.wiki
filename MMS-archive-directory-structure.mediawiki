@@ -37,7 +37,7 @@ For the storage on Eddie, we assume that we use the file system on
 ** sea-ice/1.0/2010/06/ice_conc_nh_201006011200.hdf
 * In-situ history data is identified by WMO ID (and date range) and may go into
 ** insitu/1.0/???/insitu_WMOID_14934_20100306_20100622.nc
-* Some in-situ data files cover several years. For files added in the future MMS requires that they are ingested before matchups for the respective month are computed. Therefore, ??? may be composed of &lt;year&gt;/&lt;month&gt; of the end date of the interval. To use the first two digits of the call sign for ??? requires MMS to use the file system creation date to detect new files.
+* Some in-situ data files cover several years. For files added in the future, MMS requires that they are ingested before matchups for the respective month are computed. Therefore, ??? may be composed of &lt;year&gt;/&lt;month&gt; of the end date of the interval. To use the first two digits of the call sign for ??? requires MMS to use the file system creation date to detect new files.
 * ECMWF data shall also use a structure of &lt;type&gt;/&lt;revision&gt;/&lt;year&gt;/&lt;month&gt;(/&lt;day&gt;).
 * MMS will add directory structures for extracted subscenes and for processing results of subscenes
 ** atsr_sub/1.0/2010/06/01/...
