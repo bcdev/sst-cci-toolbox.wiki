@@ -7,5 +7,6 @@ h1. Index
 * [[MD Ingestion Procedure]]
 * [[MMD Exchange Format]]
 * [[Extract Exchange Format]]
+* [[MMS archive directory structure]]
 * [[Links]]
 
