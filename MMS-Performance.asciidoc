@@ -17,33 +17,22 @@ MMD extraction is expected to be in the same order of magnitude, again. Time wil
 
 The number of observations ingested for one month (06/2010) are:
 
-`mmdb=# select sensor, count(*) from mm_observation group by sensor order by sensor;`
-
-    `sensor     | count  `
-
-`---------------+--------`
-
- `atsr_md       |  55188`
-
- `metop         | 244835`
-
- `seviri        | 167746`
-
- `aatsr         |     14`
-
- `avhrr_n18     |    424`
-
- `avhrr_n19     |    424`
-
- `tmi           |     16`
-
- `amsre         |     14`
-
- `seaice        |     60`
-
- `aai           |     30`
-
-` history       |   1410`
+```ruby
+mmdb=# select sensor, count(*) from mm_observation group by sensor order by sensor;
+    sensor     | count
+---------------+--------
+ atsr_md       |  55188
+ metop         | 244835
+ seviri        | 167746
+ aatsr         |     14
+ avhrr_n18     |    424
+ avhrr_n19     |    424
+ tmi           |     16
+ amsre         |     14
+ seaice        |     60
+ aai           |     30
+ history       |   1410
+```
 
 Note that aatsr, tmi and amsre are included only for a single day in this measurement. Two avhrr sensors have been ingested offline not counted in the 68 minutes. history files usually cover a much larger period such that there will be not this number times the number of months.
 
