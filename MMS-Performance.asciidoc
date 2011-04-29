@@ -38,14 +38,79 @@ Note that aatsr, tmi and amsre are included only for a single day in this measur
 
 The number of matchups computed are:
 
+```ruby
 `mmdb=# select pattern&7, count(*) from mm_matchup group by pattern&7 order by pattern&7 desc;
  ?column? | count  
-----------+--------`
-        `7 |   6642  (atsr, metop and seviri)`
-        `6 |  69207  (metop and seviri)`
-        `5 |   4067  (atsr and seviri)`
-        `4 | 143597  (seviri only)`
-        `3 |  14408  (atsr and metop)`
-        `2 | 161836  (metop only)`
-        `1 |  30071  (atsr only)`
+ --------+--------
+        7 |   6642  (atsr, metop and seviri)
+        6 |  69207  (metop and seviri)
+        5 |   4067  (atsr and seviri)
+        4 | 143597  (seviri only)
+        3 |  14408  (atsr and metop)
+        2 | 161836  (metop only)
+        1 |  30071  (atsr only)
+```
+
+There are major differences of the performance on different platforms. The platforms compared are:
+* thetis (operational, VMWare VM 2x 3 GHz CPUs, 4 GB mem, host system unknown)
+* bcvm05 (reference, VMWare VM 2x 2.27 GHz CPUs, 2 GB mem, host system ESXi on a Dell PowerEdge R710)
+* workstation (unix native without VM, 2x quadcore 2.6 GHz CPUs, 8 GB mem, Dell T 1500)
+
+The formerly measured runtimes on thetis where about 15 hours for ingestion and matchup together. After the preallocation of disk space this had been improved to about 6 hours. After we had set up the database from scratch we now get about 4 hours. The database may have still been scattered on the disk after preallocation which may explain the speedup by setting it up from scratch. 
+
+The times measured for ingestion and matchup are:
+* thetis: ingestion 123 min, matchup 115 min
+* bcvm05: ingestion 68 min, matchup 236 min
+* workstation: ingestion 68 min, matchup 283 min
+
+Note that the times for ingestion are more critical as file IO will increase with the inclusion of the complete set of satellite data.
+
+In order to investigate the reason for the differences we have copied the METOP MD files (7.9 GB) locally on each machine (two times with similar results):
+
+On thetis:
+```ruby
+[v1mbottc@thetis ~]$ time cp -r testdata/METOP_MD tmp
+
+real    6m30.469s
+user    0m0.912s
+sys     0m27.233s
+[v1mbottc@thetis ~]$ mkdir tmp2
+[v1mbottc@thetis ~]$ time cp -r tmp/METOP_MD tmp2
+
+real    6m20.137s
+user    0m0.872s
+sys     0m27.725s
+```
+
+On bcvm05:
+```ruby
+mms@bcvm05:~$ time cp -r mmd_test_month/METOP_MD tmp
+
+real    1m54.832s
+user    0m0.050s
+sys     0m11.420s
+mms@bcvm05:~$ mkdir tmp2
+mms@bcvm05:~$ time cp -r tmp/METOP_MD tmp2
+
+real    1m45.612s
+user    0m0.070s
+sys     0m11.630s
+```
+
+On workstation:
+```ruby
+mms@marcoz-desktop:~$ time cp -r mmd_test_month/METOP_MD tmp
+
+real    4m30.583s
+user    0m0.060s
+sys     0m15.610s
+mms@marcoz-desktop:~$ mkdir tmp2
+mms@marcoz-desktop:~$ time cp -r tmp/METOP_MD tmp2
+
+real    4m32.995s
+user    0m0.060s
+sys     0m15.780s
+```
+
+The difference may be caused by the quality of the disks. thetis is the slowest data handler, slower than a workstation.
 
