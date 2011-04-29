@@ -65,9 +65,9 @@ The times measured for ingestion and matchup are:
 * bcvm05: ingestion 68 min, matchup 236 min
 * workstation: ingestion 68 min, matchup 283 min
 
-Note that the times for ingestion are more critical as file IO will increase with the inclusion of the complete set of satellite data.
+We currently do not have an explanation for the slower matchups on bcvm05 and workstation. Note that the times for ingestion are critical as file IO will increase with the inclusion of the complete set of satellite data.
 
-In order to investigate the reason for the differences we have copied the METOP MD files (7.9 GB) locally on each machine (two times with similar results):
+In order to investigate the reason for the differences we have copied the METOP MD files (7.9 GB) locally on each machine (two times with similar results) to get times for file IO:
 
 On thetis:
 ```ruby
