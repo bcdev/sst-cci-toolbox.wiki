@@ -60,6 +60,7 @@ There are major differences of the performance on different platforms. The platf
 The formerly measured runtimes on thetis where about 15 hours for ingestion and matchup together. After the preallocation of disk space this had been improved to about 6 hours. After we had set up the database from scratch we now get about 4 hours. The database may have still been scattered on the disk after preallocation which may explain the speedup by setting it up from scratch. 
 
 The times measured for ingestion and matchup are:
+
 * thetis: ingestion 123 min, matchup 115 min
 * bcvm05: ingestion 68 min, matchup 236 min
 * workstation: ingestion 68 min, matchup 283 min
