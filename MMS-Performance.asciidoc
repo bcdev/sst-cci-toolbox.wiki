@@ -57,7 +57,7 @@ There are major differences of the performance on different platforms. The platf
 * bcvm05 (reference, VMWare VM 2x 2.27 GHz CPUs, 2 GB mem, host system ESXi on a Dell PowerEdge R710, SAS disks)
 * workstation (unix native without VM, 4x 2.6 GHz CPUs, 8 GB mem, standard PC)
 
-The formerly measured runtimes on thetis where about 15 hours for ingestion and matchup together. After the preallocation of disk space this had been improved to about 6 hours. After we had set up the database from scratch we now get about 4 hours. The database may have still been scattered on the disk after preallocation which may explain the speedup by setting it up from scratch. 
+The formerly measured runtimes on thetis where about 15 hours for ingestion and matchup together. After the preallocation of disk space this had been improved to about 6 hours. After we had set up the database from scratch we now get about 4 hours. (The database may have still been scattered on the disk after preallocation which may explain the speedup by setting it up from scratch.) 
 
 The times measured for ingestion and matchup are:
 
