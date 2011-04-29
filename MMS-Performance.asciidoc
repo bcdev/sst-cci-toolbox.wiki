@@ -39,7 +39,7 @@ Note that aatsr, tmi and amsre are included only for a single day in this measur
 The number of matchups computed are:
 
 ```ruby
-`mmdb=# select pattern&7, count(*) from mm_matchup group by pattern&7 order by pattern&7 desc;
+mmdb=# select pattern&7, count(*) from mm_matchup group by pattern&7 order by pattern&7 desc;
  ?column? | count  
  --------+--------
         7 |   6642  (atsr, metop and seviri)
