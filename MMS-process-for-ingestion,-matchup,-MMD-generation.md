@@ -6,13 +6,16 @@ backups: /exports/nas/exports/cse/geos/scratch/gc/sst-cci/db-backups
 archive: /exports/nas/exports/cse/geos/scratch/gc/sst-cci/archive
 
 The process is split into several phases:
-1. MD ingestion + removal of duplicates
-2. matchup computation
-3. timeandlocation file extraction + referenceflag updates
-4. small datasets ingestion and coincidences
-5. staging (per year or month)
-6. satellite data ingestion and coincidences (per month)
-7. ARC1+2 (+ NWP?) + reingestion (per month)
-8. NWP + ARC3 + regingestion (per month)
-9. MMD generation (per month)
+* 1. MD ingestion + removal of duplicates
+* 2. matchup computation
+* 3. timeandlocation file extraction + referenceflag updates
+* 4. small datasets ingestion and coincidences
+* 5. staging (per year or month)
+* 6. satellite data ingestion and coincidences (per month)
+* 7. ARC1+2 (+ NWP?) + reingestion (per month)
+* 8. NWP + ARC3 + regingestion (per month)
+* 9. MMD generation (per month)
+* 10. de-staging of satellite data
+
+
 
