@@ -8,5 +8,6 @@ h1. Index
 * [[MMD Exchange Format]]
 * [[Extract Exchange Format]]
 * [[MMS archive directory structure]]
+* [[MMS process for ingestion, matchup, MMD generation]]
 * [[Links]]
 
