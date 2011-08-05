@@ -35,5 +35,57 @@ Execution:
 
 performed 2011-08-04 and 2011-08-05, runtime 7.5 h
 
+Number of observations per sensor and year before removal of duplicates:
+
+    mmdb1=# select sensor, extract(year from time), count(*) from mm_observation group by sensor, extract(year from time);
+      sensor  | date_part |  count  
+    ----------+-----------+---------
+     atsr_md  |      1991 |   62914
+     atsr_md  |      1992 |  163707
+     atsr_md  |      1993 |  180238
+     atsr_md  |      1994 |  165508
+     atsr_md  |      1995 |  311393
+     atsr_md  |      1996 |  185769
+     atsr_md  |      1997 |  209854
+     atsr_md  |      1998 |  165407
+     atsr_md  |      1999 |  184064
+     atsr_md  |      2000 |  187846
+     atsr_md  |      2001 |  186961
+     atsr_md  |      2002 |  303944
+     atsr_md  |      2003 |  349071
+     atsr_md  |      2004 |  274494
+     atsr_md  |      2005 |  345834
+     atsr_md  |      2006 |  397214
+     atsr_md  |      2007 |  387729
+     atsr_md  |      2008 |  455368
+     atsr_md  |      2009 |  475167
+     atsr_md  |      2010 |  495443
+     atsr_md  |      2011 |      71
+     avhrr_md |      1991 |   90507
+     avhrr_md |      1992 |  156354
+     avhrr_md |      1993 |  171920
+     avhrr_md |      1994 |  172637
+     avhrr_md |      1995 |  223063
+     avhrr_md |      1996 |  260955
+     avhrr_md |      1997 |  212109
+     avhrr_md |      1998 |  243354
+     avhrr_md |      1999 |  310978
+     avhrr_md |      2000 |  148986
+     avhrr_md |      2001 |  456065
+     avhrr_md |      2002 |  573236
+     avhrr_md |      2003 |  768107
+     avhrr_md |      2004 |  431492
+     avhrr_md |      2005 | 1006129
+     avhrr_md |      2006 | 1064924
+     avhrr_md |      2007 |  580919
+     metop    |      2007 | 1302899
+     metop    |      2008 | 2794348
+     metop    |      2009 | 3012068
+     metop    |      2010 | 2892698
+     metop    |      2011 |       7
+     seviri   |      2009 |     273
+     seviri   |      2010 | 1889573
+    (45 rows)
+
 
 
