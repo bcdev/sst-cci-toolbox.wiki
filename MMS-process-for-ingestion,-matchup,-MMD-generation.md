@@ -38,53 +38,53 @@ performed 2011-08-04 and 2011-08-05, runtime 7.5 h
 Number of observations per sensor and year before removal of duplicates:
 
     mmdb1=# select sensor, extract(year from time), count(*) from mm_observation group by sensor, extract(year from time);
-      sensor  | date_part |  count  
-    ----------+-----------+---------
-     atsr_md  |      1991 |   62914
-     atsr_md  |      1992 |  163707
-     atsr_md  |      1993 |  180238
-     atsr_md  |      1994 |  165508
-     atsr_md  |      1995 |  311393
-     atsr_md  |      1996 |  185769
-     atsr_md  |      1997 |  209854
-     atsr_md  |      1998 |  165407
-     atsr_md  |      1999 |  184064
-     atsr_md  |      2000 |  187846
-     atsr_md  |      2001 |  186961
-     atsr_md  |      2002 |  303944
-     atsr_md  |      2003 |  349071
-     atsr_md  |      2004 |  274494
-     atsr_md  |      2005 |  345834
-     atsr_md  |      2006 |  397214
-     atsr_md  |      2007 |  387729
-     atsr_md  |      2008 |  455368
-     atsr_md  |      2009 |  475167
-     atsr_md  |      2010 |  495443
-     atsr_md  |      2011 |      71
-     avhrr_md |      1991 |   90507
-     avhrr_md |      1992 |  156354
-     avhrr_md |      1993 |  171920
-     avhrr_md |      1994 |  172637
-     avhrr_md |      1995 |  223063
-     avhrr_md |      1996 |  260955
-     avhrr_md |      1997 |  212109
-     avhrr_md |      1998 |  243354
-     avhrr_md |      1999 |  310978
-     avhrr_md |      2000 |  148986
-     avhrr_md |      2001 |  456065
-     avhrr_md |      2002 |  573236
-     avhrr_md |      2003 |  768107
-     avhrr_md |      2004 |  431492
-     avhrr_md |      2005 | 1006129
-     avhrr_md |      2006 | 1064924
-     avhrr_md |      2007 |  580919
-     metop    |      2007 | 1302899
-     metop    |      2008 | 2794348
-     metop    |      2009 | 3012068
-     metop    |      2010 | 2892698
-     metop    |      2011 |       7
-     seviri   |      2009 |     273
-     seviri   |      2010 | 1889573
+      sensor  | date_part | with dup |  no dup
+    ----------+-----------+----------+--------
+     atsr_md  |      1991 |   62914  |   52020
+     atsr_md  |      1992 |  163707  |  134722
+     atsr_md  |      1993 |  180238  |  147686
+     atsr_md  |      1994 |  165508  |  133346
+     atsr_md  |      1995 |  311393  |  246445
+     atsr_md  |      1996 |  185769  |  147516
+     atsr_md  |      1997 |  209854  |  166802
+     atsr_md  |      1998 |  165407  |  129360
+     atsr_md  |      1999 |  184064  |  142504
+     atsr_md  |      2000 |  187846  |  148694
+     atsr_md  |      2001 |  186961  |  134737
+     atsr_md  |      2002 |  303944  |  218581
+     atsr_md  |      2003 |  349071  |  245611
+     atsr_md  |      2004 |  274494  |  187291
+     atsr_md  |      2005 |  345834  |  221007
+     atsr_md  |      2006 |  397214  |  242365
+     atsr_md  |      2007 |  387729  |  239529
+     atsr_md  |      2008 |  455368  |  241556
+     atsr_md  |      2009 |  475167  |  254349
+     atsr_md  |      2010 |  495443  |  257905
+     atsr_md  |      2011 |      71  |      56
+     avhrr_md |      1991 |   90507  |   90243
+     avhrr_md |      1992 |  156354  |  155688
+     avhrr_md |      1993 |  171920  |  170942
+     avhrr_md |      1994 |  172637  |  170734
+     avhrr_md |      1995 |  223063  |  221911
+     avhrr_md |      1996 |  260955  |  260678
+     avhrr_md |      1997 |  212109  |  211721
+     avhrr_md |      1998 |  243354  |  242893
+     avhrr_md |      1999 |  310978  |  310493
+     avhrr_md |      2000 |  148986  |  147348
+     avhrr_md |      2001 |  456065  |  453347
+     avhrr_md |      2002 |  573236  |  567718
+     avhrr_md |      2003 |  768107  |  762882
+     avhrr_md |      2004 |  431492  |  429072
+     avhrr_md |      2005 | 1006129  |  972769
+     avhrr_md |      2006 | 1064924  | 1031641
+     avhrr_md |      2007 |  580919  |  580458
+     metop    |      2007 | 1302899  |  280204
+     metop    |      2008 | 2794348  |  546279
+     metop    |      2009 | 3012068  |  545244
+     metop    |      2010 | 2892698  |  590147
+     metop    |      2011 |       7  |       2
+     seviri   |      2009 |     273  |     158
+     seviri   |      2010 | 1889573  | 1331489
     (45 rows)
 
 
