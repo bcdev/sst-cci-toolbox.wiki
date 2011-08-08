@@ -33,7 +33,22 @@ Execution:
     cd mms/requests/md
     ./ingest-md.sh
 
-performed 2011-08-04 and 2011-08-05, runtime 7.5 h
+Ingestion performed 2011-08-04 and 2011-08-05, runtime 7.5 h
+
+The second part of this step removes duplicates from the MD records just ingested of ATSR_MD, METOP, SEVIRI and AVHRR_MD for 1991 to 2010.
+
+    host: thetis
+    configuration: /home/v1mbottc/mms/requests/md/mms-config-ingest-md.properties
+    tool: mmsmatchup.sh
+    trace: /home/v1mbottc/mms/log/duplicates-md.out
+
+Execution:
+
+    ssh v1mbottc@thetis
+    cd mms/requests/md
+    ./duplicates-md.sh
+
+Duplicates removal performed 2011-08-05 to 2011-08-08, runtime 56.5 h
 
 Number of observations per sensor and year before and after removal of duplicates:
 
@@ -86,8 +101,5 @@ Number of observations per sensor and year before and after removal of duplicate
      seviri   |      2009 |     273  |     158
      seviri   |      2010 | 1889573  | 1331489
     (45 rows)
-
-Duplicates removal performed 2011-08-05 to 2011-08-08, runtime 56.5 h
-
 
 
