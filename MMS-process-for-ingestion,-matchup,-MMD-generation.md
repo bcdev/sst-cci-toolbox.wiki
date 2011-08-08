@@ -35,7 +35,7 @@ Execution:
 
 performed 2011-08-04 and 2011-08-05, runtime 7.5 h
 
-Number of observations per sensor and year before removal of duplicates:
+Number of observations per sensor and year before and after removal of duplicates:
 
     mmdb1=# select sensor, extract(year from time), count(*) from mm_observation group by sensor, extract(year from time);
       sensor  | date_part | with dup |  no dup
@@ -86,6 +86,8 @@ Number of observations per sensor and year before removal of duplicates:
      seviri   |      2009 |     273  |     158
      seviri   |      2010 | 1889573  | 1331489
     (45 rows)
+
+Duplicates removal performed 2011-08-05 to 2011-08-08, runtime 56.5 h
 
 
 
