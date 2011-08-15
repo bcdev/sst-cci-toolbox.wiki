@@ -1,5 +1,10 @@
 Status 1011-08-15T14:00:00
 
+\\
+|| || ||
+| | |
+\\ \\
+
 * `MD ingestion      : 2010 .. 1991 done completed`
 * `MD duplicates     : 2010 .. 1991 done completed`
 * 'matchup1 (MD)     : 2010 .. 2005 done, 2004 running'
