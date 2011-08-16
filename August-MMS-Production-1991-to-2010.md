@@ -1,4 +1,4 @@
-Status 2011-08-15T14:00:00
+Status 2011-08-16T09:00:00
 
     x=completed
     o=ongoing
