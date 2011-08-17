@@ -1,4 +1,4 @@
-Status 2011-08-16T18:00:00
+Status 2011-08-17T09:00:00
 
     x=completed
     o=ongoing
@@ -11,7 +11,7 @@ Status 2011-08-16T18:00:00
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     MD ingestion      |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
     MD duplicates     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    matchup1 (MD)     |x|x|x|x|x|x|x|x|o| | | | | | | | | | | | (~30 min/month)
+    matchup1 (MD)     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|xcd |o| | | (~30 min/month)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     history ingestion |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
     clavrx staging    |x|x|x|x|x| | | | | | | | | | | | | | | |
