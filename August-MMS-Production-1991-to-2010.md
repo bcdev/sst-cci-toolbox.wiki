@@ -1,4 +1,4 @@
-Status 2011-08-18T09:00:00
+Status 2011-08-19T09:00:00
 
     x=completed
     o=ongoing
@@ -11,21 +11,21 @@ Status 2011-08-18T09:00:00
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     MD ingestion      |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
     MD duplicates     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    matchup1 (MD)     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed (~30 min/month)
-    ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    history ingestion |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    clavrx staging    |x|x|x|x|x| | | | | | | | | | | | | | | |
-    nwp staging       |x|x|x|x| | | | | | | | | | | | | | | | |
-    ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    sat.data staging  |x|x|x| | | | | | | | | | | | | | | | | | (~2h/month)
-    ingestion         |x|x|x| | | | | | | | | | | | | | | | | |
-    matchup2 (sat.d.) |x|x|x| | | | | | | | | | | | | | | | | | (~2h/month)
-    ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    arc1+2            |o| | | | | | | | | | | | | | | | | | | | (~3h/month, currently stable only if done sequentially)
-    nwp+arc3          |o| | | | | | | | | | | | | | | | | | | |
+    matchup1 (MD)     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed (~6h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     timeandlocation   |x| | | | | | | | | | | | | | | | | | | |
     ref.flag update   |x| | | | | | | | | | | | | | | | | | | |
+    ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+    sat.data staging  |x|x|x| | | | | | | | | | | | | | | | | | (~24h/year)
+    clavrx staging    |x|x|x|x|x| | | | | | | | | | | | | | | |
+    nwp staging       |x|x|x|x| | | | | | | | | | | | | | | | |
+    ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+    history ingestion |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
+    ingestion         |x|x|x| | | | | | | | | | | | | | | | | |
+    matchup2 (sat.d.) |x|x|x| | | | | | | | | | | | | | | | | | (~24h/year)
+    ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+    arc1+2            |x| | | | | | | | | | | | | | | | | | | | (~4h/year)
+    nwp+arc3          |d| | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     MMD complete      | | | | | | | | | | | | | | | | | | | | |
     RRDP training     | | | | | | | | | | | | | | | | | | | | |
@@ -34,5 +34,5 @@ Status 2011-08-18T09:00:00
     de-staging        | | | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~12 TB
+    staging area usage: ~12.1 TB
 
