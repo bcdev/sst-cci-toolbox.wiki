@@ -1,11 +1,8 @@
-Status 2011-08-22T09:00:00
+Status 2011-08-23T09:00:00
 
-We have tried to process arc12 and nwparc3 for 2009 and 2008 over the weekend. We run into two difficulties:
+we did not fully recover from the partial production of 2009 and 2008 during the weekend yet. The requests are prepared to do this and it is progressing but may require until tomorrow. 
 
-* too many concurrent database connections
-* disk quota exceeded for the log files (which we store in our account on the frontend)
-
-The first issue caused that about half of the data has not been processed. The second issue causes that we do not know exactly what is processed and what failed. We now need additional time to manually recover.
+Furthermore, we have an approach to group the tasks in a better way to optimise the use of the database and to avoid overload. This approach has to be implemented together with the overall automation of the production. (We still submit monthly jobs manually)
 
     x=completed
     o=ongoing
@@ -32,7 +29,7 @@ The first issue caused that about half of the data has not been processed. The s
     matchup2 (sat.d.) |x|x|x| | | | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     arc1+2            |x|o|o| | | | | | | | | | | | | | | | | | (~4h/year)
-    nwp+arc3          |d|o|o| | | | | | | | | | | | | | | | | |
+    nwp+arc3          |o|o|o| | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     MMD complete      | | | | | | | | | | | | | | | | | | | | |
     RRDP training     | | | | | | | | | | | | | | | | | | | | |
