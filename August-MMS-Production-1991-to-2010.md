@@ -1,6 +1,6 @@
 Status 2011-08-24T11:00:00
 
-Recovery for the partial production of 2009 and 2008 during the weekend continues. 2010 is completely processed but requires MMD generation (and valiadation). MMD generation for the complete MMD seems to be fixed now, including the recent updates in response to Gary's validtion of the 1996-07-02 MMD. A test runs for a single day. 
+Recovery for the partial production of 2009 and 2008 during the weekend continues. 2010 is completely processed but requires MMD generation (and valiadation). MMD generation for the complete MMD seems to be fixed now, including the recent updates in response to Gary's validtion of the 1996-06-02 MMD. A test runs for a single day. 
 
 Automation has progressed, too. Staging, ingestion and matchup2 processing runs in an automated chain for 2007.
 
