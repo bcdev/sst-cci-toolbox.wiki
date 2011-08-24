@@ -1,8 +1,8 @@
-Status 2011-08-23T09:00:00
+Status 2011-08-24T11:00:00
 
-we did not fully recover from the partial production of 2009 and 2008 during the weekend yet. The requests are prepared to do this and it is progressing but may require until tomorrow. 
+Recovery for the partial production of 2009 and 2008 during the weekend continues. 2010 is completely processed but requires MMD generation (and valiadation). MMD generation for the complete MMD seems to be fixed now, including the recent updates in response to Gary's validtion of the 1996-07-02 MMD. A test runs for a single day. 
 
-Furthermore, we have an approach to group the tasks in a better way to optimise the use of the database and to avoid overload. This approach has to be implemented together with the overall automation of the production. (We still submit monthly jobs manually)
+Automation has progressed, too. Staging, ingestion and matchup2 processing runs in an automated chain for 2007.
 
     x=completed
     o=ongoing
@@ -17,26 +17,24 @@ Furthermore, we have an approach to group the tasks in a better way to optimise 
     MD duplicates     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
     matchup1 (MD)     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed (~6h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    timeandlocation   |x| | | | | | | | | | | | | | | | | | | |
+    timeandlocation   |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
     ref.flag update   |x| | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    sat.data staging  |x|x|x|x| | | | | | | | | | | | | | | | | (~24h/year)
-    clavrx staging    |x|x|x|x|x| | | | | | | | | | | | | | | |
-    nwp staging       |x|x|x|x| | | | | | | | | | | | | | | | |
+    data staging      |x|x|x|x| | | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     history ingestion |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    ingestion         |x|x|x| | | | | | | | | | | | | | | | | |
-    matchup2 (sat.d.) |x|x|x| | | | | | | | | | | | | | | | | | (~24h/year)
+    ingestion         |x|x|x|o| | | | | | | | | | | | | | | | |
+    matchup2 (sat.d.) |x|x|x|o| | | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    arc1+2            |x|o|o| | | | | | | | | | | | | | | | | | (~4h/year)
-    nwp+arc3          |o|o|o| | | | | | | | | | | | | | | | | |
+    arc1+2            |x|x|x| | | | | | | | | | | | | | | | | | (~4h/year)
+    nwp+arc3          |x|o|o| | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    MMD complete      | | | | | | | | | | | | | | | | | | | | |
+    MMD complete      |d| | | | | | | | | | | | | | | | | | | |
     RRDP training     | | | | | | | | | | | | | | | | | | | | |
     RRDP alg.sel.     | | | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        | | | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~18 TB
+    staging area usage: ~20 TB
 
