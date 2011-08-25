@@ -1,6 +1,6 @@
-Status 2011-08-24T11:00:00
+Status 2011-08-25T15:00:00
 
-Recovery for the partial production of 2009 and 2008 during the weekend continues. 2010 is completely processed but requires MMD generation (and valiadation). MMD generation for the complete MMD seems to be fixed now, including the recent updates in response to Gary's validtion of the 1996-06-02 MMD. A test runs for a single day. 
+Recovery for the partial production of 2009 and 2008 during the weekend continues. 2010 is completely processed but requires MMD generation (and valiadation). MMD generation for one 2010-12-02 MMD is under validation. 
 
 Automation has progressed, too. Staging, ingestion and matchup2 processing runs in an automated chain for 2007.
 
@@ -23,15 +23,15 @@ Automation has progressed, too. Staging, ingestion and matchup2 processing runs 
     data staging      |x|x|x|x| | | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     history ingestion |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    ingestion         |x|x|x|o| | | | | | | | | | | | | | | | |
-    matchup2 (sat.d.) |x|x|x|o| | | | | | | | | | | | | | | | | (~24h/year)
+    ingestion         |x|x|x|x| | | | | | | | | | | | | | | | |
+    matchup2 (sat.d.) |x|x|x|x| | | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     arc1+2            |x|x|x| | | | | | | | | | | | | | | | | | (~4h/year)
-    nwp+arc3          |x|o|o| | | | | | | | | | | | | | | | | |
+    nwp+arc3          |x|x|o| | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     MMD complete      |d| | | | | | | | | | | | | | | | | | | |
-    RRDP training     | | | | | | | | | | | | | | | | | | | | |
-    RRDP alg.sel.     | | | | | | | | | | | | | | | | | | | | |
+    RRDP training     |d| | | | | | | | | | | | | | | | | | | |
+    RRDP alg.sel.     |d| | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        | | | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
