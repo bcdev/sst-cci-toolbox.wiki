@@ -60,6 +60,10 @@
     NWP/ARC3: ARC3 failing
     AATSR missing for 2009-11-20 - 2009-11-25
 
+    NWP matchups
+    2009-02-26 - 2009-02-28 : processing failed
+    2009-03-06 - 2009-03-09 : processing failed
+
 ## 2008
 
     ARC1/2: missing clavr-cld
