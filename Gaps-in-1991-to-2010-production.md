@@ -70,9 +70,6 @@
     NSS.GHRR.NM.D08366.S2218.E2359.B3389596.WI
     NSS.GHRR.NN.D08366.S1904.E2059.B1863335.GC
 
-    NWP/ARC3: unable to create sensor mmd file
-    AVHRR N18 missing for 2008-01-01 - 2008-01-05
-
 ## 2007
 
 ## 2006
