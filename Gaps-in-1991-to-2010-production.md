@@ -51,6 +51,15 @@
     NSS.GHRR.NP.D09365.S2059.E2247.B0463132.GC
     NSS.GHRR.NP.D09365.S2241.E2359.B0463232.GC
 
+    NWP/ARC3: missing ARC 1/2 output
+    AVHRR M02 missing for Jan 2009
+
+    NWP/ARC3: missing lb data
+    AVHRR N19 missing for 2009-01-01 - 2009-02-20
+
+    NWP/ARC3: ARC3 failing
+    AATSR missing for 2009-11-20 - 2009-11-25
+
 ## 2008
 
     ARC1/2: missing clavr-cld
@@ -60,6 +69,9 @@
     NSS.GHRR.NL.D08366.S2230.E2359.B4266970.GC
     NSS.GHRR.NM.D08366.S2218.E2359.B3389596.WI
     NSS.GHRR.NN.D08366.S1904.E2059.B1863335.GC
+
+    NWP/ARC3: unable to create sensor mmd file
+    AVHRR N18 missing for 2008-01-01 - 2008-01-05
 
 ## 2007
 
