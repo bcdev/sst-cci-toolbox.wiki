@@ -1,6 +1,6 @@
 Status 2011-08-26T23:00:00
 
-Recovery for the partial production of 2009 and 2008 during the weekend is finished. 2010 to 2008 are completely processed but requires MMD generation. MMD generation has failed for various reasons (imcomplete configuration of rules, bug in some data caching strategy that occurred after several hours, emmory limitations when using Eddie standard options) during the last 4 nights. 
+Recovery for the partial production of 2009 and 2008 during the weekend is finished. 2010 to 2008 are completely processed but requires MMD generation. MMD generation has failed for various reasons (hard to find bug in some data caching strategy that occurred after several hours, memory limitations when using Eddie standard options) during the last 4 nights. 
 
     x=completed
     o=ongoing
