@@ -16,7 +16,7 @@ Recovery for the partial production of 2009 and 2008 during the weekend is finis
     matchup1 (MD)     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed (~6h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     timeandlocation   |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    ref.flag update   |x|x|x|x| | | | | | | | | | | | | | | | |
+    ref.flag update   |x|x|x| | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     data staging      |x|x|x|x| | | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
