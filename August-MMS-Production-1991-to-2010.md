@@ -1,6 +1,6 @@
 Status 2011-09-02T09:00:00
 
-We had to update MMDs already generated to fix handling of different units used in MD inputs ("celcius") and configuration typos (metop and seviri elem and line variables). This has to be finalised for 2010 and 2009. RRDP dataset generation for 5 months of 2010 and 2009 is still ongoing. Also production of 2007 is ongoing.
+We had to update MMDs already generated to fix handling of different units used in MD inputs ("celcius") and configuration typos (metop and seviri elem and line variables). This has to be finalised for 2010 and 2009. RRDP dataset generation for 5 months of 2010 is still ongoing. Also production of 2007 is ongoing.
 
     x=completed
     o=ongoing
