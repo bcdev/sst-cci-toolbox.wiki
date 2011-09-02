@@ -1,6 +1,6 @@
-Status 2011-08-26T23:00:00
+Status 2011-09-02T09:00:00
 
-Recovery for the partial production of 2009 and 2008 during the weekend is finished. 2010 to 2008 are completely processed but require MMD generation. MMD generation has failed for various reasons (hard to find bug in some data caching strategy that occurred after several hours, memory limitations when using Eddie standard options) during the last 4 nights. 
+We had to update MMDs already generated to fix handling of different units used in MD inputs ("celcius") and configuration typos (metop and seviri elem and line variables). This has to be finalised for 2010 and 2009. RRDP dataset generation for 5 months of 2010 and 2009 is still ongoing. Also production of 2007 is ongoing.
 
     x=completed
     o=ongoing
@@ -16,7 +16,7 @@ Recovery for the partial production of 2009 and 2008 during the weekend is finis
     matchup1 (MD)     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed (~6h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     timeandlocation   |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    ref.flag update   |x|x|x| | | | | | | | | | | | | | | | | |
+    ref.flag update   |x|x|x|x|x|o|o|o|o|o|o|o|o|o|o|o|o|o|o|o|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     data staging      |x|x|x|x| | | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
@@ -28,11 +28,11 @@ Recovery for the partial production of 2009 and 2008 during the weekend is finis
     nwp+arc3          |x|x|x|o| | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     MMD complete      |o|o| | | | | | | | | | | | | | | | | | |
-    RRDP training     |o| | | | | | | | | | | | | | | | | | | |
-    RRDP alg.sel.     |o| | | | | | | | | | | | | | | | | | | |
+    RRDP training     |o|o| | | | | | | | | | | | | | | | | | |
+    RRDP alg.sel.     |o|o| | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        | | | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~20 TB
+    staging area usage: ~18 TB
 
