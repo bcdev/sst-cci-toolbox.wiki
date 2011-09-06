@@ -1,6 +1,6 @@
-Status 2011-09-02T09:00:00
+Status 2011-09-06T10:00:00
 
-We had to update MMDs already generated to fix handling of different units used in MD inputs ("celcius") and configuration typos (metop and seviri elem and line variables). This has to be finalised for 2010 and 2009. RRDP dataset generation for 5 months of 2010 is still ongoing. Also production of 2007 is ongoing.
+Validation has revealed that the time of AVHRR observations had been converted in a wrong way. This influences ARC3 processing and the MMDs generated so far. MMD generation for one month of 2008 is still ongoing. We still face the problem that increased concurrency leads to extended runtimes of the single job.
 
     x=completed
     o=ongoing
@@ -18,21 +18,21 @@ We had to update MMDs already generated to fix handling of different units used 
     timeandlocation   |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
     ref.flag update   |x|x|x|x|x|o|o|o|o|o|o|o|o|o|o|o|o|o|o|o|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    data staging      |x|x|x|x| | | | | | | | | | | | | | | | | (~24h/year)
+    data staging      |x|x|x|x|x| | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     history ingestion |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    ingestion         |x|x|x|x| | | | | | | | | | | | | | | | |
-    matchup2 (sat.d.) |x|x|x|x| | | | | | | | | | | | | | | | | (~24h/year)
+    ingestion         |x|x|x|x|x| | | | | | | | | | | | | | | |
+    matchup2 (sat.d.) |x|x|x|x|o| | | | | | | | | | | | | | | | (~24h/year)
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     arc1+2            |x|x|x|o| | | | | | | | | | | | | | | | | (~4h/year)
     nwp+arc3          |x|x|x|o| | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    MMD complete      |o|o| | | | | | | | | | | | | | | | | | |
-    RRDP training     |o|o| | | | | | | | | | | | | | | | | | |
-    RRDP alg.sel.     |o|o| | | | | | | | | | | | | | | | | | |
+    MMD complete      |x|x|o| | | | | | | | | | | | | | | | | |
+    RRDP training     |x|o|o| | | | | | | | | | | | | | | | | |
+    RRDP alg.sel.     |x|o| | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        | | | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~18 TB
+    staging area usage: ~19 TB
 
