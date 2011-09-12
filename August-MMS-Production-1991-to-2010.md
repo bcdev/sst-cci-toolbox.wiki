@@ -1,6 +1,6 @@
-Status 2011-09-08T14:00:00
+Status 2011-09-12T09:00:00
 
-Validation has revealed that the time of AVHRR observations had been converted in a wrong way. This influences ARC3 processing and the MMDs generated so far. It has been decided to re-process 2010 to 2008 and to update the MMDs generated so far. A one-day MMD has been verified and considered ok. Reprocessing has been started with 2010.
+Re-processsing the already completed years has made some progress during the weekend. 2010 is complete again, 2009 is currently being processed. The database server thets currently is the bottleneck. It got into a state of swapping the night from Friday to Saturday. Only cancelling all jobs on Eddie and waiting 3 hours finally allowed login and restart of the production Saturday noon.
 
     x=completed
     o=ongoing
@@ -25,12 +25,12 @@ Validation has revealed that the time of AVHRR observations had been converted i
     ingestion         |x|x|x|x|x| | | | | | | | | | | | | | | |
     matchup2 (sat.d.) |x|x|x|x|x| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    arc1+2            |r|.|.|.| | | | | | | | | | | | | | | | |
-    nwp+arc3          |.|.|.|.| | | | | | | | | | | | | | | | |
+    arc1+2            |x|r|.|.| | | | | | | | | | | | | | | | |
+    nwp+arc3          |x|r|.|.| | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    MMD complete      |.|.|.| | | | | | | | | | | | | | | | | |
-    RRDP training     |.|.|.| | | | | | | | | | | | | | | | | |
-    RRDP alg.sel.     |.|.| | | | | | | | | | | | | | | | | | |
+    MMD complete      |x|r|.| | | | | | | | | | | | | | | | | |
+    RRDP training     |x|r|.| | | | | | | | | | | | | | | | | |
+    RRDP alg.sel.     |x|r| | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        | | | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
