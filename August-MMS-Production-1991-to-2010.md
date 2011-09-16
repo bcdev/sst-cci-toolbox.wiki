@@ -1,6 +1,6 @@
-Status 2011-09-12T09:00:00
+Status 2011-09-16T09:00:00
 
-Re-processsing the already completed years has made some progress during the weekend. 2010 is complete again, 2009 is currently being processed. The database server thets currently is the bottleneck. It got into a state of swapping the night from Friday to Saturday. Only cancelling all jobs on Eddie and waiting 3 hours finally allowed login and restart of the production Saturday noon.
+Re-processsing had to be restarted for the steps starting from arc3 after detecting the bug in NWP interpolation. Corrections had to be applied to the results after detecting the mixup of channels in ARC3 outputs. The RRDP test dataset fpr 2010 has been completed, but the generation of the full MMD for 2010 failed several times because of overload of the database server and is ongoing. Further optimisation may help but is time-consuming.
 
     x=completed
     o=ongoing
@@ -25,12 +25,12 @@ Re-processsing the already completed years has made some progress during the wee
     ingestion         |x|x|x|x|x| | | | | | | | | | | | | | | |
     matchup2 (sat.d.) |x|x|x|x|x| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    arc1+2            |x|r|.|.| | | | | | | | | | | | | | | | |
-    nwp+arc3          |x|r|.|.| | | | | | | | | | | | | | | | |
+    arc1+2            |x|x|.|.| | | | | | | | | | | | | | | | |
+    nwp+arc3          |x|.|.|.| | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    MMD complete      |x|r|.| | | | | | | | | | | | | | | | | |
-    RRDP training     |x|r|.| | | | | | | | | | | | | | | | | |
-    RRDP alg.sel.     |x|r| | | | | | | | | | | | | | | | | | |
+    MMD complete      |r|.|.| | | | | | | | | | | | | | | | | |
+    RRDP training     |x|.|.| | | | | | | | | | | | | | | | | |
+    RRDP alg.sel.     |r|.| | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        | | | | | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
