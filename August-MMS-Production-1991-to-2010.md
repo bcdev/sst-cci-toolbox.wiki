@@ -1,6 +1,6 @@
 Status 2011-09-23T17:00:00
 
-Re-processsing of 2010 and 2009 is complted, the last step MMD generation for 2008 is ongoing.
+Re-processsing of 2010 and 2009 is completed, the MMD generation for 2008 is ongoing.
 
     x=completed
     o=ongoing
