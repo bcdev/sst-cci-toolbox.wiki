@@ -76,6 +76,32 @@
 
 ## 2007
 
+core file size          (blocks, -c) 0
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 212992
+max locked memory       (kbytes, -l) 32
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 1024
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) unlimited
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 212992
+virtual memory          (kbytes, -v) 2252800
+file locks                      (-x) unlimited
+forrtl: severe (174): SIGSEGV, segmentation fault occurred
+Image              PC                Routine            Line        Source             
+MMD_SCREEN_Linux   0000000000447B70  Unknown               Unknown  Unknown
+MMD_SCREEN_Linux   0000000000442240  Unknown               Unknown  Unknown
+MMD_SCREEN_Linux   0000000000407661  Unknown               Unknown  Unknown
+MMD_SCREEN_Linux   00000000004002FE  Unknown               Unknown  Unknown
+MMD_SCREEN_Linux   0000000000635430  Unknown               Unknown  Unknown
+MMD_SCREEN_Linux   00000000004001E9  Unknown               Unknown  Unknown
+production gap: nwparc3-2007-09-d-atsr.3 failed, MMD_SCREEN_Linux failed
+
 ## 2006
 
 
