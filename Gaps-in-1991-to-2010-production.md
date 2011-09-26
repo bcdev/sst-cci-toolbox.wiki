@@ -187,4 +187,13 @@
 
 ## 2006
 
+    [v1mbottc@eddie382 nwparc3-2006-03-d]$ ./cdo8966377145471367239.sh
+    cdo: v1hpg.c:190: v1h_get_nc_type: Assertion `type == 1 || type == 2 || type == 3 || type == 4 || type == 5 || type == 6' failed.
+    ./cdo8966377145471367239.sh: line 2: 32061 Aborted                 cdo -M -f nc mergetime ...
+
+    [v1mbottc@eddie382 nwparc3-2006-03-e]$ ./cdo1345164696262099198.sh
+    cdo: v1hpg.c:190: v1h_get_nc_type: Assertion `type == 1 || type == 2 || type == 3 || type == 4 || type == 5 || type == 6' failed.
+    ./cdo1345164696262099198.sh: line 2: 32100 Aborted                 cdo -M -f nc mergetime ...
+
+
 
