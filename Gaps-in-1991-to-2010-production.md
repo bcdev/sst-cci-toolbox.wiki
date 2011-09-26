@@ -26,6 +26,32 @@
     NSS.GHRR.M2.D10129.S0217.E0223.B1843232.SV
     NSS.GHRR.M2.D10338.S2222.E2226.B2141313.SV
 
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/12/01/ATS_TOA_1PRUPA20101201_135138_000065273097_00067_45771_2503.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'avhrr.m02/v1/2010/12/04/NSS.GHRR.M2.D10338.S2241.E2241.B2141313.SV.gz'.
+    org.esa.cci.sst.tools.ToolException: java.lang.ArrayIndexOutOfBoundsException: -51
+    WARNING: Failed to ingest file 'avhrr.m02/v1/2010/12/04/NSS.GHRR.M2.D10338.S2311.E2312.B2141313.SV.gz'.
+    org.esa.cci.sst.tools.ToolException: java.lang.ArrayIndexOutOfBoundsException: -51
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/11/12/ATS_TOA_1PRUPA20101112_020609_000065273096_00218_45491_1863.N1.gz'.
+    java.io.EOFExceptionWARNING: Failed to ingest file 'atsr.3/v1/2010/11/13/ATS_TOA_1PRUPA20101113_181146_000065273096_00242_45515_1922.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/11/13/ATS_TOA_1PRUPA20101113_181146_000065273096_00242_45515_1922.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/11/29/ATS_TOA_1PRUPA20101129_082409_000065273097_00035_45739_2434.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/09/03/ATS_TOA_1PRUPA20100903_185002_000065272092_00356_44498_7211.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/09/06/ATS_TOA_1PRUPA20100906_121323_000065272092_00395_44537_7312.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/09/08/ATS_TOA_1PRUPA20100908_225420_000065272092_00430_44572_7482.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/09/09/ATS_TOA_1PRUPA20100909_204207_000065272092_00443_44585_7501.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/09/10/ATS_TOA_1PRUPA20100910_050507_000065272092_00448_44590_7507.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+    WARNING: Failed to ingest file 'atsr.3/v1/2010/09/11/ATS_TOA_1PRUPA20100911_043329_000065272092_00462_44604_7536.N1.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+
 ## 2009
 
     ARC1/2: missing clavr-cld
@@ -75,6 +101,9 @@
     NSS.GHRR.NN.D08366.S1904.E2059.B1863335.GC
 
 ## 2007
+
+    WARNING: Failed to ingest file 'insitu-history/v01/64/insitu_WMOID_64931_20061204_20071221.nc'.
+    org.esa.cci.sst.tools.ToolException: latitude attributes (61.0300 .. 99.5400) out of range (-90.0 .. 90.0)
 
     core file size          (blocks, -c) 0
     data seg size           (kbytes, -d) unlimited
