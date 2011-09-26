@@ -1,6 +1,6 @@
-Status 2011-09-23T17:00:00
+Status 2011-09-26T11:00:00
 
-Re-processsing of 2010 and 2009 is completed, the MMD generation for 2008 is ongoing.
+Re-processsing of 2010, 2009 and 2008 are completed, the MMD generation for 2007 is ongoing. We still observe many issues that require manual interaction. Some of them can be solved by simply re-running (e.g. some CDO failures). Others require modification of parameters (MMD generation requires more main memory for certain months). Others again require to skip the failure after analysis (ARC2 fails in some cases).
 
     x=completed
     o=ongoing
@@ -25,15 +25,15 @@ Re-processsing of 2010 and 2009 is completed, the MMD generation for 2008 is ong
     ingestion         |x|x|x|x|x| | | | | | | | | | | | | | | |
     matchup2 (sat.d.) |x|x|x|x|x| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    arc1+2            |x|x|x|r| | | | | | | | | | | | | | | | |
-    nwp+arc3          |x|x|x|.| | | | | | | | | | | | | | | | |
+    arc1+2            |x|x|x|x| | | | | | | | | | | | | | | | |
+    nwp+arc3          |x|x|x|x| | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    MMD complete      |x|x|r| | | | | | | | | | | | | | | | | |
-    RRDP training     |x|x|r| | | | | | | | | | | | | | | | | |
-    RRDP alg.sel.     |x|x|r| | | | | | | | | | | | | | | | | |
+    MMD complete      |x|x|x|o| | | | | | | | | | | | | | | | |
+    RRDP training     |x|x|x|o| | | | | | | | | | | | | | | | |
+    RRDP alg.sel.     |x|x|x|o| | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    de-staging        | | | | | | | | | | | | | | | | | | | | |
+    de-staging        |x| |x| | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~20 TB
+    staging area usage: ~17 TB
 
