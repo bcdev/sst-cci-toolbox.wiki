@@ -102,6 +102,60 @@
     MMD_SCREEN_Linux   00000000004001E9  Unknown               Unknown  Unknown
     production gap: nwparc3-2007-09-d-atsr.3 failed, MMD_SCREEN_Linux failed
 
+    [v1mbottc@frontend03 ~]$ tail -n30 /exports/home/v1mbottc/inst/log/arc12-2007-03-c-n17.out
+     Reading in data in KLM version 3+
+     Data is in GAC format
+     Dataset is from AVHRR-17
+    Quality Problems (top/frame errors) scan line, position       1      1
+    Quality Problems (calibration) scan line, position       2      2
+    End of quality problems on scan line, position     21     21
+    Quality Problems (calibration) scan line, position     701    701
+    Quality Problems (Calib 1) or 3A/B transition, scan line, position     704    704
+    End of quality problems on scan line, position    705    705
+     fewer scan lines (        6510 ) than in header (       13552 )
+    forrtl: severe (174): SIGSEGV, segmentation fault occurred
+    Image              PC                Routine            Line        Source             
+    libc.so.6          00002AC681A93155  Unknown               Unknown  Unknown
+    libc.so.6          00002AC681A946DF  Unknown               Unknown  Unknown
+    libc.so.6          00002AC681A953E2  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002AC680F12867  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002AC68103A0D1  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002AC681036D84  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002AC680E5C21C  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002AC680E5BB41  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002AC680E76875  Unknown               Unknown  Unknown
+    libhdf5_fortran.s  00002AC680983811  Unknown               Unknown  Unknown
+    libhdf5_fortran.s  00002AC680983AB2  Unknown               Unknown  Unknown
+    libhdf5_fortran.s  00002AC680979701  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   00000000005DE6E6  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   00000000004E6B7C  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   000000000061A0F6  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   000000000040F65C  Unknown               Unknown  Unknown
+    libc.so.6          00002AC681A3D994  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   000000000040F569  Unknown               Unknown  Unknown
+
+    [v1mbottc@frontend03 ~]$ tail -n20 /exports/home/v1mbottc/inst/log/arc12-2007-01-b-n18.out
+    End of quality problems on scan line, position    312    312
+    Quality Problems (navigation) scan line, position    1682   1682
+    End of quality problems on scan line, position   1687   1687
+     fewer scan lines (        7386 ) than in header (       13729 )
+    forrtl: severe (174): SIGSEGV, segmentation fault occurred
+    Image              PC                Routine            Line        Source             
+    libc.so.6          00002B1CD078F155  Unknown               Unknown  Unknown
+    libc.so.6          00002B1CD0790E2E  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002B1CCFB5815E  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002B1CCFB57B41  Unknown               Unknown  Unknown
+    libhdf5.so.6       00002B1CCFB72875  Unknown               Unknown  Unknown
+    libhdf5_fortran.s  00002B1CCF67F811  Unknown               Unknown  Unknown
+    libhdf5_fortran.s  00002B1CCF67FAB2  Unknown               Unknown  Unknown
+    libhdf5_fortran.s  00002B1CCF675701  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   00000000005DE6E6  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   00000000004E6B7C  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   000000000061A0F6  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   000000000040F65C  Unknown               Unknown  Unknown
+    libc.so.6          00002B1CD0739994  Unknown               Unknown  Unknown
+    AVHRR_ARC2_Linux   000000000040F569  Unknown               Unknown  Unknown
+
 ## 2006
 
 
