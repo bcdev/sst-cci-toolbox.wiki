@@ -187,6 +187,16 @@
 
 ## 2006
 
+    forrtl: severe (174): SIGSEGV, segmentation fault occurred
+    Image              PC                Routine            Line        Source             
+    MMD_SCREEN_Linux   0000000000447B70  Unknown               Unknown  Unknown
+    MMD_SCREEN_Linux   0000000000442240  Unknown               Unknown  Unknown
+    MMD_SCREEN_Linux   0000000000407661  Unknown               Unknown  Unknown
+    MMD_SCREEN_Linux   00000000004002FE  Unknown               Unknown  Unknown
+    MMD_SCREEN_Linux   0000000000635430  Unknown               Unknown  Unknown
+    MMD_SCREEN_Linux   00000000004001E9  Unknown               Unknown  Unknown
+    production gap: nwparc3-2006-03-d-atsr.3 failed, MMD_SCREEN_Linux failed
+
     [v1mbottc@eddie382 nwparc3-2006-03-d]$ ./cdo8966377145471367239.sh
     cdo: v1hpg.c:190: v1h_get_nc_type: Assertion `type == 1 || type == 2 || type == 3 || type == 4 || type == 5 || type == 6' failed.
     ./cdo8966377145471367239.sh: line 2: 32061 Aborted                 cdo -M -f nc mergetime ...
