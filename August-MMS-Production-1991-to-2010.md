@@ -1,6 +1,6 @@
-Status 2011-09-26T11:00:00
+Status 2011-09-30T09:00:00
 
-Re-processsing of 2010, 2009 and 2008 are completed, the MMD generation for 2007 is ongoing. We still observe many issues that require manual interaction. Some of them can be solved by simply re-running (e.g. some CDO failures). Others require modification of parameters (MMD generation requires more main memory for certain months). Others again require to skip the failure after analysis (ARC2 fails in some cases).
+Processsing of 2010, 2009, 2008 and 2007 are completed, the MMD generation for 2006 is ongoing. We still observe many issues (~ 20% of the steps that are else automatically scheduled) that require manual interaction. Some of them can be solved by simply re-running (e.g. some CDO failures). Others require modification of parameters (MMD generation requires more main memory for certain months). Others again require to skip the failure after analysis (ARC2 fails in some cases).
 
     x=completed
     o=ongoing
@@ -25,15 +25,15 @@ Re-processsing of 2010, 2009 and 2008 are completed, the MMD generation for 2007
     ingestion         |x|x|x|x|x| | | | | | | | | | | | | | | |
     matchup2 (sat.d.) |x|x|x|x|x| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    arc1+2            |x|x|x|x| | | | | | | | | | | | | | | | |
-    nwp+arc3          |x|x|x|x| | | | | | | | | | | | | | | | |
+    arc1+2            |x|x|x|x|x| | | | | | | | | | | | | | | |
+    nwp+arc3          |x|x|x|x|x| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    MMD complete      |x|x|x|o| | | | | | | | | | | | | | | | |
-    RRDP training     |x|x|x|o| | | | | | | | | | | | | | | | |
-    RRDP alg.sel.     |x|x|x|o| | | | | | | | | | | | | | | | |
+    MMD complete      |x|x|x|x|o| | | | | | | | | | | | | | | |
+    RRDP training     |x|x|x|x|o| | | | | | | | | | | | | | | |
+    RRDP alg.sel.     |x|x|o|x|o| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        |x| |x| | | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~17 TB
+    staging area usage: ~15 TB
 
