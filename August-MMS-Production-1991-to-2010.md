@@ -1,6 +1,6 @@
 Status 2011-09-30T09:00:00
 
-Processsing of 2010, 2009, 2008 and 2007 are completed, the MMD generation for 2006 is ongoing. We still observe many issues (~ 20% of the steps that are else automatically scheduled) that require manual interaction. Some of them can be solved by simply re-running (e.g. some CDO failures). Others require modification of parameters (MMD generation requires more main memory for certain months). Others again require to skip the failure after analysis (ARC2 fails in some cases).
+Processsing of 2010, 2009, 2008 and 2007 are completed, the MMD generation for 2006 is ongoing. We still observe many issues (~ 20% of the steps that are else automatically scheduled) that require manual interaction. Some of them can be solved by simply re-running (e.g. some CDO failures). Others require modification of parameters (MMD generation requires more main memory for certain months). Others again require to skip the failure after analysis (ARC2 fails in some cases, or input data is missing). The main limitation still is thetis that requires more than one hour per query instead of less than 10 seconds if overloaded.
 
     x=completed
     o=ongoing
