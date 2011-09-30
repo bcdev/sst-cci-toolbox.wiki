@@ -32,7 +32,7 @@ Processsing of 2010, 2009, 2008 and 2007 are completed, the MMD generation for 2
     RRDP training     |x|x|x|x|o| | | | | | | | | | | | | | | |
     RRDP alg.sel.     |x|x|o|x|o| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    de-staging        |x| |x| | | | | | | | | | | | | | | | | |
+    de-staging        |x| | |x| | | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
     staging area usage: ~15 TB
