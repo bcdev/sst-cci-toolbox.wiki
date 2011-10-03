@@ -209,6 +209,22 @@
 
     WARNING: Failed to ingest file 'amsr-e/v05/2003/03/06/20030306-AMSRE-REMSS-L2P-amsr_l2b_v05_r04463.dat-v01.nc.gz'.
     java.io.EOFException at java.util.zip.GZIPInputStream.readUByte(GZIPInputStream.java:207)
+    WARNING: Failed to ingest file 'atsr.2/v1/2003/02/06/AT2_TOA_1PTRAL20030206_094909_000000001081_00336_40771_0000.E2.gz'.
+    java.util.zip.ZipException: invalid block type
+    WARNING: Failed to ingest file 'atsr.2/v1/2003/02/06/AT2_TOA_1PTRAL20030206_112945_000000001081_00337_40772_0000.E2.gz'.
+    java.util.zip.ZipException: invalid stored block lengths
+    WARNING: Failed to ingest file 'atsr.2/v1/2003/02/12/AT2_TOA_1PTRAL20030212_200414_000000001081_00428_40863_0000.E2.gz'.
+    java.util.zip.ZipException: invalid stored block lengths
+    WARNING: Failed to ingest file 'atsr.2/v1/2003/02/12/AT2_TOA_1PTRAL20030212_232526_000000001081_00430_40865_0000.E2.gz'.
+    java.util.zip.ZipException: invalid stored block lengths
+    WARNING: Failed to ingest file 'atsr.2/v1/2003/02/13/AT2_TOA_1PTRAL20030213_074825_000000001081_00435_40870_0000.E2.gz'.
+    java.io.IOException: Corrupt GZIP trailer
+    WARNING: Failed to ingest file 'atsr.2/v1/2003/02/13/AT2_TOA_1PTRAL20030213_143048_000000001081_00439_40874_0000.E2.gz'.
+    java.util.zip.ZipException: oversubscribed dynamic bit lengths tree
+    WARNING: Failed to ingest file 'atsr.2/v1/2003/02/13/AT2_TOA_1PTRAL20030213_161124_000000001081_00440_40875_0000.E2.gz'.
+    java.util.zip.ZipException: invalid distance code
+    WARNING: Failed to ingest file 'atsr.2/v1/2003/02/13/AT2_TOA_1PTRAL20030213_193237_000000001081_00442_40877_0000.E2.gz'.
+    java.util.zip.ZipException: invalid distance code
 
 ## 2002
 
