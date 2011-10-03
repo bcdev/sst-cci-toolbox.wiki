@@ -205,5 +205,12 @@
     cdo: v1hpg.c:190: v1h_get_nc_type: Assertion `type == 1 || type == 2 || type == 3 || type == 4 || type == 5 || type == 6' failed.
     ./cdo1345164696262099198.sh: line 2: 32100 Aborted                 cdo -M -f nc mergetime ...
 
+## 2003
+
+    WARNING: Failed to ingest file 'amsr-e/v05/2003/03/06/20030306-AMSRE-REMSS-L2P-amsr_l2b_v05_r04463.dat-v01.nc.gz'.
+    java.io.EOFException at java.util.zip.GZIPInputStream.readUByte(GZIPInputStream.java:207)
+
+## 2002
+
 
 
