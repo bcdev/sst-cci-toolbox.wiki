@@ -228,6 +228,18 @@
 
 ## 2002
 
+## 1995
+
+    WARNING: Failed to ingest file 'atsr.2/v1/1995/09/10/AT2_TOA_1PTRAL19950910_035426_000000001004_00175_02033_0000.E2.gz'.
+    java.util.zip.ZipException: incomplete distance tree
+    WARNING: Failed to ingest file 'atsr.2/v1/1995/09/16/AT2_TOA_1PTRAL19950916_122858_000000001004_00266_02124_0000.E2.gz'.
+    java.util.zip.ZipException: too many length or distance symbols
+    WARNING: Failed to ingest file 'atsr.2/v1/1995/09/16/AT2_TOA_1PTRAL19950916_155010_000000001004_00268_02126_0000.E2.gz'.
+    java.util.zip.ZipException: invalid distance code
+    WARNING: Failed to ingest file 'atsr.2/v1/1995/09/17/AT2_TOA_1PTRAL19950917_033420_000000001004_00275_02133_0000.E2.gz'.
+    java.io.EOFException: Unexpected end of ZLIB input stream
+
+
 ## 1992
 
     WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S0041.E0234.B1705152.WI.gz'.
