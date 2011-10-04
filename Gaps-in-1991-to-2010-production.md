@@ -228,5 +228,74 @@
 
 ## 2002
 
+## 1992
+
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S0041.E0234.B1705152.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S0230.E0424.B1705253.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S0419.E0613.B1705354.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S0751.E0936.B1705556.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S0933.E1112.B1705657.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S1108.E1254.B1705758.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S1249.E1434.B1705859.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S1108.E1254.B1705758.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/01/16/NSS.GHRR.NH.D92016.S1249.E1434.B1705859.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1992/03/26/NSS.GHRR.ND.D92086.S2216.E2351.B0450910.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1992/03/29/NSS.GHRR.ND.D92089.S0029.E0224.B0453840.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/04/16/NSS.GHRR.NH.D92107.S1817.E1946.B1834748.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1992/04/11/NSS.GHRR.ND.D92102.S1442.E1507.B0473232.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1992/04/22/NSS.GHRR.ND.D92113.S1100.E1208.B0488585.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1992/04/23/NSS.GHRR.ND.D92114.S2339.E0125.B0490709.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1992/05/05/NSS.GHRR.NH.D92126.S1257.E1404.B1861212.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1992/05/01/NSS.GHRR.ND.D92122.S0030.E0224.B0500709.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1992/05/01/NSS.GHRR.ND.D92122.S1605.E1759.B0501718.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1992/05/01/NSS.GHRR.ND.D92122.S1755.E1930.B0501819.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+
+## 1991
+
+    WARNING: Failed to ingest file 'avhrr.n10/v1/1991/08/10/NSS.GHRR.NG.D91222.S0202.E0241.B2542323.GC.gz'.
+    org.esa.cci.sst.tools.ToolException: java.lang.ArrayIndexOutOfBoundsException: -51
+    WARNING: Failed to ingest file 'avhrr.n10/v1/1991/08/17/NSS.GHRR.NG.D91229.S0050.E0241.B2552122.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n10/v1/1991/08/19/NSS.GHRR.NG.D91231.S0012.E0204.B2555051.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n10/v1/1991/08/19/NSS.GHRR.NG.D91231.S0202.E0234.B2555151.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n10/v1/1991/08/19/NSS.GHRR.NG.D91231.S0202.E0236.B2555151.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n10/v1/1991/09/05/NSS.GHRR.NG.D91248.S0003.E0154.B2579193.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1991/09/19/NSS.GHRR.ND.D91262.S0100.E0250.B0181111.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1991/09/21/NSS.GHRR.ND.D91264.S2352.E0146.B0185254.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n11/v1/1991/10/11/NSS.GHRR.NH.D91284.S0448.E0553.B1568585.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1991/10/03/NSS.GHRR.ND.D91276.S0112.E0259.B0201010.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1991/11/12/NSS.GHRR.ND.D91316.S0031.E0224.B0257779.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1991/12/03/NSS.GHRR.ND.D91337.S0140.E0241.B0287777.WI.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
+    WARNING: Failed to ingest file 'avhrr.n12/v1/1991/12/04/NSS.GHRR.ND.D91338.S0149.E0213.B0289191.GC.gz'.
+    java.lang.IndexOutOfBoundsException: Index: 0, Size: 0
 
 
