@@ -35,5 +35,5 @@ Processsing of 2010 to 2006 is completed, the MMD generation for 2003/2002 is on
     de-staging        |x| |x|x|x| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~15 TB
+    staging area usage: ~18 TB
 
