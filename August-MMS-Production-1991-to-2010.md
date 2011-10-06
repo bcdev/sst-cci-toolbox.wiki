@@ -1,6 +1,6 @@
-Status 2011-10-05T16:00:00
+Status 2011-10-06T12:00:00
 
-Processsing of 2010 to 2006 is completed, the MMD generation for 2003/2002 is ongoing. 
+Processsing of 2010 to 2006 is completed, the MMD generation for 2003/2002, 1995, and 1992/1991 is ongoing. 
 
     x=completed
     o=ongoing
@@ -22,18 +22,18 @@ Processsing of 2010 to 2006 is completed, the MMD generation for 2003/2002 is on
     data staging      |x|x|x|x|x| | |x|x| | | | | |x|x| | |x|x|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     history ingestion |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    ingestion         |x|x|x|x|x| | |x|x| | | | | |x|x| | |x|x|
-    matchup2 (sat.d.) |x|x|x|x|x| | |x|x| | | | | |x|x| | |x|x|
+    ingestion         |x|x|x|x|x| | |x|x| | | | | | |x| | |x|x|
+    matchup2 (sat.d.) |x|x|x|x|x| | |x|x| | | | | | |x| | |x|x|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    arc1+2            |x|x|x|x|x| | |x|x| | | | | |o|o| | |o|o|
-    nwp+arc3          |x|x|x|x|x| | |x|o| | | | | | | | | | | |
+    arc1+2            |x|x|x|x|x| | |x|x| | | | | | |x| | |x|x|
+    nwp+arc3          |x|x|x|x|x| | |x|x| | | | | | |x| | |x|x|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    MMD complete      |x|x|x|x|o| | |o|o| | | | | | | | | | | |
-    RRDP training     |x|x|x|x|o| | |o|o| | | | | | | | | | | |
-    RRDP alg.sel.     |x|x|o|x|o| | |o|o| | | | | | | | | | | |
+    MMD complete      |x|x|x|x|o| | |o|o| | | | | | |o| | |o|o|
+    RRDP training     |x|x|x|x|o| | |x|x| | | | | | |o| | |o|o|
+    RRDP alg.sel.     |x|x|o|x|o| | |x|x| | | | | | |o| | |o|o|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        |x| |x|x|x| | | | | | | | | | | | | | | |
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~18 TB
+    staging area usage: ~19 TB
 
