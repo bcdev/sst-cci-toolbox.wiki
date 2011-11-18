@@ -32,10 +32,9 @@ The RRDP and the high latitude extracts are complete, further the MMD of 1991, 1
     MMD complete      |x|x|x|x|x|x|x|x|x| | | | |x|x|x|o| |o|x|
     RRDP training     |x|x|x|x|x|-|-|x|x|-|-|-|-|-|-|x|-|-|x|x| completed
     RRDP alg.sel.     |x|x|x|x|x|-|-|x|x|-|-|-|-|-|-|x|-|-|x|x| completed
+    high latitude     |-|x|-|-|-|-|-|x|-|-|-|-|-|x|x|x|-|-|-|-| completed
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     de-staging        |x|x|x|x|x|x|x|x|x| | | | |x|x|x| | | |x|
-    ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    high latitude     |-|x|-|-|-|-|-|x|-|-|-|-|-|x|x|x|-|-|-|-| completed
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
     staging area usage: ~12 TB
