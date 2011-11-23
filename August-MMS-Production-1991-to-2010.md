@@ -1,6 +1,6 @@
-Status 2011-11-21T15:00:00
+Status 2011-11-23T14:00:00
 
-The RRDP and the high latitude extracts are complete, further the MMD of 1991-1997, and 2002-2010. The production of 2001 is ongoing.
+The RRDP and the high latitude extracts are complete, further the MMD of 1991-1997, and 2000-2010. The production of 1999 is ongoing.
 
     x=completed
     o=ongoing
@@ -18,24 +18,24 @@ The RRDP and the high latitude extracts are complete, further the MMD of 1991-19
     matchup1 (MD)     |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     timeandlocation   |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    ref.flag update   |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|
+    ref.flag update   |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    data staging      |x|x|x|x|x|x|x|x|x|x| | | |x|x|x|x|x|x|x|
+    data staging      |x|x|x|x|x|x|x|x|x|x|x|o| |x|x|x|x|x|x|x|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     history ingestion |x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x|x| completed
-    ingestion         |x|x|x|x|x|x|x|x|x|x| | | |x|x|x|x|x|x|x|
-    matchup2 (sat.d.) |x|x|x|x|x|x|x|x|x|x| | | |x|x|x|x|x|x|x|
+    ingestion         |x|x|x|x|x|x|x|x|x|x|x|o| |x|x|x|x|x|x|x|
+    matchup2 (sat.d.) |x|x|x|x|x|x|x|x|x|x|x| | |x|x|x|x|x|x|x|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    arc1+2            |x|x|x|x|x|x|x|x|x|o| | | |x|x|x|x|x|x|x|
-    nwp+arc3          |x|x|x|x|x|x|x|x|x|o| | | |x|x|x|x|x|x|x|
+    arc1+2            |x|x|x|x|x|x|x|x|x|x|x| | |x|x|x|x|x|x|x|
+    nwp+arc3          |x|x|x|x|x|x|x|x|x|x|x| | |x|x|x|x|x|x|x|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    MMD complete      |x|x|x|x|x|x|x|x|x| | | | |x|x|x|x|x|x|x|
+    MMD complete      |x|x|x|x|x|x|x|x|x|x|x| | |x|x|x|x|x|x|x|
     RRDP training     |x|x|x|x|x|-|-|x|x|-|-|-|-|-|-|x|-|-|x|x| completed
     RRDP alg.sel.     |x|x|x|x|x|-|-|x|x|-|-|-|-|-|-|x|-|-|x|x| completed
     high latitude     |-|x|-|-|-|-|-|x|-|-|-|-|-|x|x|x|-|-|-|-| completed
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-    de-staging        |x|x|x|x|x|x|x|x|x| | | | |x|x|x|x|x|x|x|
+    de-staging        |x|x|x|x|x|x|x|x|x|x|x| | |x|x|x|x|x|x|x|
     ------------------+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
     
-    staging area usage: ~7 TB
+    staging area usage: ~8 TB
 
