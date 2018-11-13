@@ -7,9 +7,6 @@
   * PM_EXE_DIR: points to the directory where the shell scripts of LSF/PMonitor interface reside. Wil be appended to path
   * PM_PYTHON_EXEC: points to the python executable set up in the previous step
 
-
-
-
 ### New files
 * copy new files to SW environment
   * pmonitor.py
@@ -17,5 +14,10 @@
   * /jasmin/jasmin_job_monitor.py
   * /jasmin/status_codes.py
   * job_status_callback.sh
+
+### Update existing software
+* Workflow
+  * replace all calls to _wait_for_completion_and_terminate()_ with _wait_for_completion_
+  * use alternative construction parameter for PMOnitor: _PMonitor(preconditions, usecase, hosts, calls, logdir=log_dir, simulation=simulation, polling="job_status_callback.sh")_
 
 
