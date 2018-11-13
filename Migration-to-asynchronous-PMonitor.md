@@ -21,5 +21,6 @@
   * use alternative construction parameter for PMonitor: _PMonitor(preconditions, usecase, hosts, calls, logdir=log_dir, simulation=simulation, polling="job_status_callback.sh")_
 * Start scripts
   * in all _xxx_start.sh_ scripts remove the line that puts the shell process into polling mode: _wait_for_task_jobs_completion $jobname_
+  * update - if necessary - the variables defining Python executable and bin directory (PM_PYTHON_EXEC, PM_EXE_DIR)
 
 
