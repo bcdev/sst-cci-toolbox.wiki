@@ -18,6 +18,6 @@
 ### Update existing software
 * Workflow
   * replace all calls to _wait_for_completion_and_terminate()_ with _wait_for_completion_
-  * use alternative construction parameter for PMOnitor: _PMonitor(preconditions, usecase, hosts, calls, logdir=log_dir, simulation=simulation, polling="job_status_callback.sh")_
+  * use alternative construction parameter for PMonitor: _PMonitor(preconditions, usecase, hosts, calls, logdir=log_dir, simulation=simulation, polling="job_status_callback.sh")_
 
 
