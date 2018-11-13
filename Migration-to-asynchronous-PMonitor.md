@@ -3,5 +3,5 @@
 
 ### Python environment
 * create conda env containing a Python 3.6 (also tested with 2.7) and
-** six
+* * * six
 
