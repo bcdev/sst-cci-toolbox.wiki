@@ -8,3 +8,12 @@
 * create conda env containing a Python 3.6 (also tested with 2.7) and
   * six
 
+### New files
+* copy new files to SW environment
+  * pmonitor.py
+  * threadpool.py
+  * /jasmin/jasmin_job_monitor.py
+  * /jasmin/status_codes.py
+  * job_status_callback.sh
+
+
